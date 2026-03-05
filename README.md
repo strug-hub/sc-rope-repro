@@ -4,7 +4,7 @@ Reproducibility repository for the manuscript:
 
 **"sc-RoPE: Robust inference for multi-donor single-cell RNA-sequencing analysis"**
 
-This repository contains:
+This repository contains two workflows:
 
 - `simulation/`: simulation generation and manuscript figure regeneration
 - `hlca_coexpression/`: HLCA CFTR co-expression analysis and output tables/figures
