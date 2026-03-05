@@ -238,4 +238,4 @@ Generated PDFs appear under `figs/dual/*/combined/**` including `main/` publicat
 
 ## License
 
-This repository is released under the GNU General Public License v2.0 (GPL-2.0).
+This module is distributed under GNU GPL-2.0. See the top-level `../LICENSE`.

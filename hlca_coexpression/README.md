@@ -60,4 +60,4 @@ Python:
 - `scanpy`, `anndata`, `numpy`, `pyyaml`
 
 ## License
-This repository is released under the GNU General Public License v2.0 (GPL-2.0). See `LICENSE`.
+This module is distributed under GNU GPL-2.0. See the top-level `../LICENSE`.
