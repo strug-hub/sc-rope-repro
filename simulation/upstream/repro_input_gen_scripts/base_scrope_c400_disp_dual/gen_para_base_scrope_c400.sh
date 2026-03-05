@@ -1,0 +1,34 @@
+#!/bin/bash
+
+# ----------------------------
+# Parameter generator for scRoPE-adjusted base simulations (CPS=400, null only)
+# ----------------------------
+
+ng_list=(30 50 100 200)
+CPS_list=(400)
+sig2_list=(0.01 0.05 0.1 0.5 1)
+phi_list=(0.01 0.1 1 10)
+lambda_s_list=(-2 0)
+n_reps=500
+n_cores=10
+p_cutoff=0.05
+
+effcell=0
+effsub=0
+
+output_file="parameter_combinations_base_scrope_c400.txt"
+rm -f "$output_file"
+
+for ng in "${ng_list[@]}"; do
+  for CPS in "${CPS_list[@]}"; do
+    for sig2 in "${sig2_list[@]}"; do
+      for phi in "${phi_list[@]}"; do
+        for lambda_s in "${lambda_s_list[@]}"; do
+          echo "$sig2 $phi $CPS $n_reps $ng $n_cores $effcell $effsub $p_cutoff $lambda_s" >> "$output_file"
+        done
+      done
+    done
+  done
+done
+
+echo "Parameter combinations (null only) written to $output_file (\"base_scrope_c400\")."

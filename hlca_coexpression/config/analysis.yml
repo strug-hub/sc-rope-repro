@@ -1,0 +1,28 @@
+qc:
+  keep_conditions: ["CF", "Healthy"]
+  min_counts: 500
+  max_counts: 100000
+  min_genes: 300
+  max_genes: 6000
+  max_mito_percent: 20
+  min_cells_per_gene: 300
+
+coexpression:
+  donor_min_cells: 100
+  core_only: false
+  epithelial_only: true
+  target_gene: "CFTR"
+  scale_factor: 1000
+  ncore: 5
+  opt: "lbfgs"
+  fallback_to_trust: true
+  use_hl_for_low_mfs: false
+  hl_mfs_threshold: 30
+  min_donors_per_celltype: 1
+
+coexpression_covariates:
+  A2: ["anatomical_region_ccf_score", "sex"]
+
+targets:
+  cf_modifier_genes: ["ANO1", "APIP", "ATP12A", "EHF", "MUC5AC", "MUC5B", "SLC26A4", "SLC26A9", "SLC6A14", "SLC9A3", "NHERF1", "NHERF2", "EZR", "CFTR"]
+  target_celltypes: ["ciliated columnar cell of tracheobronchial tree", "respiratory basal cell", "epithelial cell of lower respiratory tract", "club cell", "nasal mucosa goblet cell", "pulmonary alveolar type 2 cell", "multi-ciliated epithelial cell", "pulmonary alveolar type 1 cell", "epithelial cell of alveolus of lung", "ionocyte"]

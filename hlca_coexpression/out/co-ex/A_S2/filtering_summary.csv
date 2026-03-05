@@ -1,0 +1,9 @@
+Filter Status,Significance Class,n_rows,mean_gene_pct,mean_cftr_pct
+Excluded (low expression),Both,6,11.583333333333332,3.3038333333333334
+Excluded (low expression),Naive only,5,42.126,2.4392
+Excluded (low expression),Non-significant,40,17.9731,8.515774999999998
+Excluded (low expression),Robust only,3,44.18666666666667,2.045
+Included in main analysis,Both,13,27.896076923076922,8.319384615384616
+Included in main analysis,Naive only,2,16.454,10.934
+Included in main analysis,Non-significant,33,27.921515151515152,28.201333333333327
+Included in main analysis,Robust only,1,40.488,16.023

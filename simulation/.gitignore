@@ -1,0 +1,5 @@
+.DS_Store
+figs/
+out/sim_disp_dual/sim_*/
+.quickstart_tmp/
+sim_sand/

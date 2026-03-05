@@ -1,0 +1,10 @@
+# Copy to config/paths.yml and edit absolute paths for your machine.
+
+raw_h5ad: "/ABS/PATH/cd9ac225-682a-4f39-b0de-29caeb532bec.h5ad"
+raw_counts_h5ad: "/ABS/PATH/raw_counts_fixed.h5ad"
+
+# Large derived artifacts should live outside git.
+derived_root: "/ABS/PATH/hlca_coex_derived"
+
+# Repo-relative output root for manuscript artifacts.
+output_root: "out"
