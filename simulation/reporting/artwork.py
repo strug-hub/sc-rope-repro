@@ -8,7 +8,7 @@ from pathlib import Path
 from reportlab.lib.colors import HexColor, white
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
-from reportlab.pdfbase.ttfonts import TTFont
+from plot_fonts import register_plot_fonts
 from reportlab.pdfgen import canvas
 
 WIDTH = 136 * mm
@@ -27,17 +27,7 @@ COUNTS = (30, 50, 100, 200)
 
 
 def fonts():
-    candidates = [
-        (Path("/System/Library/Fonts/Supplemental"), "Arial.ttf", "Arial Bold.ttf"),
-        (Path("/usr/share/fonts/truetype/liberation2"), "LiberationSans-Regular.ttf", "LiberationSans-Bold.ttf"),
-        (Path("/usr/share/fonts/truetype/dejavu"), "DejaVuSans.ttf", "DejaVuSans-Bold.ttf"),
-    ]
-    for directory, regular, bold in candidates:
-        if (directory / regular).is_file() and (directory / bold).is_file():
-            for name, path in (("FigSans", regular), ("FigBold", bold)):
-                pdfmetrics.registerFont(TTFont(name, str(directory / path)))
-            return
-    raise RuntimeError("Install or select an embeddable sans-serif TrueType family with Greek glyphs.")
+    register_plot_fonts("FigSans", "FigBold")
 
 
 def percent(row):

@@ -30,16 +30,18 @@ def schedule():
 
 
 def run(output, check):
-    if platform.system() != "Darwin":
-        raise SystemExit("The original benchmark workers measure peak memory on macOS.")
+    system = platform.system()
+    if system not in ("Darwin", "Linux"):
+        raise SystemExit("Fresh peak-memory measurements require macOS or Linux.")
     output = output.resolve()
     output.mkdir(parents=True, exist_ok=False)
     env = {**os.environ, **dict.fromkeys(THREADS, "1")}
-    build = output / "build"
-    build.mkdir()
-    shutil.copyfile(CODE / "scrope_memory.c", build / "scrope_memory.c")
-    subprocess.run(["R", "CMD", "SHLIB", "scrope_memory.c"], cwd=build, env=env, check=True)
-    env["SCROPE_MEMORY_LIBRARY"] = str(build / "scrope_memory.so")
+    if system == "Darwin":
+        build = output / "build"
+        build.mkdir()
+        shutil.copyfile(CODE / "scrope_memory.c", build / "scrope_memory.c")
+        subprocess.run(["R", "CMD", "SHLIB", "scrope_memory.c"], cwd=build, env=env, check=True)
+        env["SCROPE_MEMORY_LIBRARY"] = str(build / "scrope_memory.so")
     manifest = json.loads((HERE / "panels/manifest.json").read_text())
     for p in (1, 2, 3):
         key = f"P{p}"

@@ -1,6 +1,7 @@
 #!/usr/bin/env Rscript
 script <- gsub("~+~", " ", sub("^--file=", "", commandArgs()[grep("^--file=", commandArgs())][1]), fixed = TRUE)
 source(file.path(dirname(script), "lib/common.R"))
+source(file.path(ROOT, "scripts/lib/fit_input_hash.R"))
 verify_versions()
 suppressPackageStartupMessages(library(scRoPE, lib.loc = LIB))
 release <- read_json(file.path(ROOT, "config/release.json"), simplifyVector = TRUE)
@@ -37,13 +38,19 @@ for (i in seq_len(nrow(reg))) {
   y <- r$count[match(b$requests$gene,rownames(r$count)),match(b$cell_ids,r$cell_ids),drop=FALSE]
   q <- req[match(b$requests$request_id,req$request_id),]
   s <- ledger[[b$block_id]]
+  observed_hash <- digest(list(y,b$donor_id,b$design,b$offset),algo="sha256")
+  exact_input <- identical(observed_hash, s$input_sha256)
+  if (!exact_input && !identical(design_rounded_input_sha256(y,b$donor_id,b$design,b$offset),
+                                 s$design_rounded_input_sha256)) {
+    stop("Rebuilt fit inputs differ from the published inputs for ", b$block_id)
+  }
   stopifnot(identical(b$requests$gene,q$gene), all(q$cell_type==b$cell_type),
     identical(colnames(y), b$cell_ids), identical(rownames(y), b$requests$gene),
-    digest(list(y,b$donor_id,b$design,b$offset),algo="sha256") == s$input_sha256,
     identical(toJSON(s$call_args,auto_unbox=TRUE),toJSON(expected_args,auto_unbox=TRUE)),
     b$design_valid, b$block_id==reg$block_id[i], b$specification_id==reg$specification_id[i])
   audit[[i]] <- data.frame(block_id=b$block_id, specification_id=b$specification_id, request_id=q$request_id,
-    input_sha256=s$input_sha256, call_matches_v040=TRUE)
+    input_sha256=observed_hash, published_input_sha256=s$input_sha256,
+    exact_published_input=exact_input, call_matches_v040=TRUE)
 }
 audit <- do.call(rbind,audit)
 stopifnot(nrow(audit)==n_requests, all(vapply(split(audit$request_id,audit$specification_id),function(x) length(x)==49 && setequal(x,req$request_id),TRUE)))

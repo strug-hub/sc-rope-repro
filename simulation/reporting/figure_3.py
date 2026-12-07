@@ -8,7 +8,7 @@ from math import sqrt
 from reportlab.lib.colors import HexColor
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
-from reportlab.pdfbase.ttfonts import TTFont
+from plot_fonts import register_plot_fonts
 from reportlab.pdfgen import canvas
 
 WIDTH = 136 * mm
@@ -67,17 +67,8 @@ def read_data(path):
     return estimates
 
 def embed_fonts():
-    for directory,regular,bold in (
-        ("/System/Library/Fonts/Supplemental","Arial.ttf","Arial Bold.ttf"),
-        ("/usr/share/fonts/truetype/liberation2","LiberationSans-Regular.ttf","LiberationSans-Bold.ttf"),
-        ("/usr/share/fonts/truetype/dejavu","DejaVuSans.ttf","DejaVuSans-Bold.ttf"),
-    ):
-        paths = [Path(directory)/name for name in (regular,bold)]
-        if all(p.is_file() for p in paths):
-            for font,path in zip(("FigRegular","FigBold"),paths):
-                pdfmetrics.registerFont(TTFont(font,str(path)))
-            return
-    raise RuntimeError("A supported embeddable font is required.")
+    register_plot_fonts("FigRegular", "FigBold")
+
 
 class Drawing:
     """Use native PDF points; locations in this file increase downward."""

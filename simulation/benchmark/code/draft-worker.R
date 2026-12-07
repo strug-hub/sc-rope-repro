@@ -51,7 +51,7 @@ draft_measure <- function(row, input_dir) {
     row$thread_limits <- as.list(Sys.getenv(c("OMP_NUM_THREADS", "OMP_THREAD_LIMIT",
         "VECLIB_MAXIMUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS",
         "BLIS_NUM_THREADS", "RCPP_PARALLEL_NUM_THREADS")))
-    stopifnot(Sys.info()[["sysname"]] == "Darwin", row$version == versions[[pkg]],
+    stopifnot(row$version == versions[[pkg]],
               all(unlist(row$thread_limits) == "1"))
     if (is_scrope) {
         row$commit <- "c87c9069b5d8ebb2e43fd802c6c9827cba5f789e"
@@ -151,7 +151,8 @@ draft_worker <- function(args) {
     genes <- if (method == "EDGER_QL") 96L else targets
     tests_per_gene <- switch(method, EDGER_QL = 1L, NEBULA_LN = 2L, NEBULA_HL = 2L, 4L)
     row <- list(replicate = rep_id, workload = workload, method = method,
-                R = R.version.string, blas = unname(extSoftVersion()["BLAS"]), pid = Sys.getpid(),
+                R = R.version.string, system = Sys.info()[["sysname"]], architecture = R.version$arch,
+                blas = basename(unname(extSoftVersion()["BLAS"])), pid = Sys.getpid(),
                 donors = donors, cells_per_donor = depth, cells = donors * depth,
                 target_genes = targets, input_genes = genes, expected_tests = genes * tests_per_gene,
                 target_expected_tests = targets * tests_per_gene, available_tests = 0L,

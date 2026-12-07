@@ -4,8 +4,7 @@ from pathlib import Path
 
 from reportlab.lib import colors
 from reportlab.lib.units import mm
-from reportlab.pdfbase import pdfmetrics
-from reportlab.pdfbase.ttfonts import TTFont
+from plot_fonts import register_plot_fonts
 from reportlab.pdfgen.canvas import Canvas
 
 
@@ -27,18 +26,7 @@ WHITE = "#FFFFFF"
 
 
 def register_fonts():
-    families = (
-        ("/System/Library/Fonts/Supplemental", "Arial.ttf", "Arial Bold.ttf"),
-        ("/usr/share/fonts/truetype/liberation2", "LiberationSans-Regular.ttf", "LiberationSans-Bold.ttf"),
-        ("/usr/share/fonts/truetype/dejavu", "DejaVuSans.ttf", "DejaVuSans-Bold.ttf"),
-    )
-    for folder, regular, bold in families:
-        paths = [Path(folder) / fn for fn in (regular, bold)]
-        if all(p.is_file() for p in paths):
-            for key, path in zip(("Regular", "Bold"), paths):
-                pdfmetrics.registerFont(TTFont(key, str(path)))
-            return
-    raise RuntimeError("A sans-serif font family with regular and bold faces is required.")
+    register_plot_fonts("Regular", "Bold")
 
 
 def read_rates():

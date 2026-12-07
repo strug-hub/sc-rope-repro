@@ -5,7 +5,8 @@ pgmm_row <- function(rep_id, workload) {
     depth <- if (workload == "cells40") 40L else 400L
     genes <- if (workload == "genes20") 20L else 5L
     list(replicate = rep_id, workload = workload, method = "PGMM", R = R.version.string,
-         blas = unname(extSoftVersion()["BLAS"]), pid = Sys.getpid(), donors = donors,
+         system = Sys.info()[["sysname"]], architecture = R.version$arch,
+         blas = basename(unname(extSoftVersion()["BLAS"])), pid = Sys.getpid(), donors = donors,
          cells_per_donor = depth, cells = donors * depth, target_genes = genes,
          input_genes = genes, expected_tests = 4L * genes, target_expected_tests = 4L * genes,
          available_tests = 0L, target_available_tests = 0L, returned = FALSE, attempted = FALSE,
@@ -21,7 +22,7 @@ pgmm_setup <- function(row, input_dir, config_path, check) {
     row$version <- as.character(utils::packageVersion("scRoPE"))
     row$commit <- "c87c9069b5d8ebb2e43fd802c6c9827cba5f789e"
     row$thread_limits <- as.list(Sys.getenv(threads))
-    stopifnot(Sys.info()[["sysname"]] == "Darwin", row$version == "0.4.1",
+    stopifnot(row$version == "0.4.1",
               all(unlist(row$thread_limits) == "1"))
     invisible(loadNamespace("scRoPE"))
     config <- readRDS(config_path)

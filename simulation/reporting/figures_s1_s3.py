@@ -1,18 +1,17 @@
 """Typeset S1--S3 as publication-sized vector artwork from the frozen plot data.
 
-Requires ReportLab and Arial TrueType fonts (set SCROPE_FONT_DIR if needed).
+Requires ReportLab and the simulation plot fonts (see the simulation README).
 Run from any directory; --data and --out can override the project defaults.
 """
 import argparse
 import csv
-import os
 from collections import defaultdict
 from pathlib import Path
 
 from reportlab.lib import colors
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
-from reportlab.pdfbase.ttfonts import TTFont
+from plot_fonts import register_plot_fonts
 from reportlab.pdfgen.canvas import Canvas
 
 
@@ -332,13 +331,7 @@ def main():
     parser.add_argument("--data", type=Path, default=DATA)
     parser.add_argument("--out", type=Path, default=HERE / "figures-supp")
     args = parser.parse_args()
-    font_directory = Path(os.environ.get("SCROPE_FONT_DIR", "/System/Library/Fonts/Supplemental"))
-    names = ("Arial.ttf", "Arial Bold.ttf")
-    if not (font_directory / names[0]).is_file() and "SCROPE_FONT_DIR" not in os.environ:
-        font_directory = Path("/usr/share/fonts/truetype/liberation2")
-        names = ("LiberationSans-Regular.ttf", "LiberationSans-Bold.ttf")
-    for tag, file in zip(("Figure", "FigureBold"), names):
-        pdfmetrics.registerFont(TTFont(tag, str(font_directory/file)))
+    register_plot_fonts("Figure", "FigureBold")
     rows = figure_data(args.data)
     args.out.mkdir(parents=True, exist_ok=True)
     for name in COUNTS:

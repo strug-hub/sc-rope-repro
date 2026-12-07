@@ -1,13 +1,11 @@
 """Build supplementary calibration figures and their exact source table without running fits.
 
-Usage: python build_calibration.py [--integration PATH] [--project PATH]
-Requires reportlab. Set SCROPE_FONT_DIR if Arial TrueType fonts live elsewhere.
+Usage: python calibration.py --out DIRECTORY
 """
 import argparse
 import csv
 import gzip
 import math
-import os
 import re
 from pathlib import Path
 from statistics import NormalDist
@@ -16,7 +14,7 @@ from reportlab.lib.colors import HexColor, white
 from reportlab.lib.pagesizes import letter
 from reportlab.lib.utils import simpleSplit
 from reportlab.pdfbase import pdfmetrics
-from reportlab.pdfbase.ttfonts import TTFont
+from plot_fonts import register_plot_fonts
 from reportlab.pdfgen import canvas
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -51,13 +49,7 @@ ink = HexColor("#213A3B")
 muted = HexColor("#536867")
 line_col = HexColor("#D7E0DF")
 accent = HexColor("#00665D")
-fontdir = Path(os.environ.get("SCROPE_FONT_DIR", "/System/Library/Fonts/Supplemental"))
-names = ("Arial.ttf", "Arial Bold.ttf", "Georgia.ttf")
-if not (fontdir / names[0]).is_file() and "SCROPE_FONT_DIR" not in os.environ:
-    fontdir = Path("/usr/share/fonts/truetype/liberation2")
-    names = ("LiberationSans-Regular.ttf", "LiberationSans-Bold.ttf", "LiberationSerif-Regular.ttf")
-for tag, name in zip(("SuppRegular", "SuppBold", "SuppSerif"), names):
-    pdfmetrics.registerFont(TTFont(tag, str(fontdir / name)))
+register_plot_fonts("SuppRegular", "SuppBold", "SuppSerif")
 normal, bold = "SuppRegular", "SuppBold"
 
 def csvrows(path):

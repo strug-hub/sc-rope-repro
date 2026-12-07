@@ -12,4 +12,4 @@ The command reconstructs 1,000 random-number streams from master seed 20261126, 
 
 The output directory contains `fits/`, `input-hashes.csv`, `fitted-contrasts.csv`, `table-s12-numeric.csv` and `table-s12.tex`. Add `--check` to compare the finished table, generated inputs, estimated coefficients, standard errors, p-values and test availability with the original results. Only that comparison reads the files in `reference/`. The original typesetting script could not be located. The supplied layout reconstructs the table from the fitted values.
 
-[Validation record](validation/from-seed.json)
+The full `--check` requires exact input checksums and permits an absolute difference of at most `1e-8` for fitted numerical quantities. Across platforms, small differences in floating-point calculations can affect a serialized input checksum. The [Ubuntu check](../../.github/workflows/linux.yml) reports the first replicate's checksum agreement separately and compares both fitted contrasts, the test availability and the fitting route. [Full validation on macOS](validation/from-seed.json)

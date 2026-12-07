@@ -1,0 +1,84 @@
+name: Check analyses on Ubuntu
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  reports:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Install reporting dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends r-base-core r-cran-data.table r-cran-r.utils fonts-dejavu-core tex-gyre texlive-fonts-recommended texlive-latex-extra texlive-pictures
+          python -m pip install -r simulation/reporting/requirements.txt -r hlca_coexpression/reporting/requirements.txt
+      - name: Rebuild simulation figures and tables
+        working-directory: simulation
+        run: python reporting/rebuild.py outputs/published
+      - name: Check Linux peak-memory measurement
+        working-directory: simulation/benchmark
+        shell: Rscript --vanilla {0}
+        run: |
+          source("code/memory.R")
+          sample <- sc_memory_snapshot("linux_check")
+          stopifnot(identical(sample$backend, "LINUX_PROC_STATUS_VMHWM_KIB"),
+                    length(sample$peak_rss_bytes) == 1L, is.finite(sample$peak_rss_bytes),
+                    sample$peak_rss_bytes > 0)
+      - name: Rebuild and check HLCA figures, tables and workbook
+        working-directory: hlca_coexpression
+        run: |
+          python scripts/report.py --results reference/results --out outputs/saved
+          python reporting/check_displays.py --out outputs/saved
+
+  simulation-fit:
+    runs-on: ubuntu-24.04
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      RCPP_PARALLEL_NUM_THREADS: '1'
+    defaults:
+      run:
+        working-directory: simulation/table-s12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: '4.5.2'
+      - name: Install compilers and libraries for the R packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends build-essential cmake gfortran libblas-dev liblapack-dev libnlopt-dev libtbb-dev libcurl4-openssl-dev libssl-dev
+      - name: Install locked Table S12 dependencies and scRoPE
+        shell: Rscript --vanilla {0}
+        run: |
+          install.packages("renv", repos = "https://cloud.r-project.org")
+          renv::restore(lockfile = "renv.lock", library = .libPaths()[1], prompt = FALSE)
+      - name: Generate and fit the first Table S12 dataset
+        run: |
+          Rscript --vanilla verify-versions.R
+          Rscript --vanilla replicate.R 1 "$RUNNER_TEMP"
+      - name: Check HLCA input comparisons
+        working-directory: hlca_coexpression
+        run: Rscript --vanilla tests/fit-input-hash.R
+      - name: Compare both fitted contrasts with the published run
+        shell: Rscript --vanilla {0}
+        run: |
+          fit <- readRDS(file.path(Sys.getenv("RUNNER_TEMP"), "rep001.rds"))
+          expected <- subset(read.csv("reference/original-fits.csv"), rep == 1)
+          observed <- fit$result$public$coefficient_availability
+          observed <- observed[match(expected$coefficient, observed$coefficient), ]
+          fields <- c("beta", "model_se", "robust_se", "model_p_value", "p_value")
+          difference <- max(abs(as.matrix(observed[fields]) - as.matrix(expected[fields])))
+          flags <- c("coefficient", "available", "model_available", "route", "source")
+          stopifnot(identical(fit$rep, 1L), nrow(expected) == 2L, is.finite(difference),
+                    difference <= 1e-8, all(vapply(flags, function(k) identical(observed[[k]], expected[[k]]), logical(1))))
+          hashes <- read.csv("reference/hashes.csv")
+          message("Exact input checksum match: ", identical(fit$input_sha256, hashes$input_sha256[hashes$rep == 1]))
+          message("Largest absolute difference across both contrasts: ", difference)

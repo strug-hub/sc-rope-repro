@@ -49,11 +49,13 @@ Cases with DEVIL require the separate package `devil` 0.99.0, from `caravagnalab
 
 ## Compare with the published study
 
-The `data/` directory contains compact published summaries and selected per-fit reference records. Use them to render the original displays without running the simulation. This reporting path requires the Python plotting packages, R, LaTeX with PGFPlots and the associated fonts. Pixel comparison also requires Poppler.
+The `data/` directory contains published summaries and selected per-fit records. To rebuild the figures and check the numerical tables, use the Python plotting packages, the study R library and `pdflatex` with the `standalone`, TikZ, Latin Modern and TeX Gyre Heros packages.
 
 ```sh
-python reporting/rebuild.py outputs/published --check-figures
+python reporting/rebuild.py outputs/published
 ```
+
+For plots on Linux, install the regular and bold TrueType faces of Liberation Sans or DejaVu Sans. The plotting scripts search standard system and user font directories. To select a specific installed family, set `SCROPE_FONT_DIR` to its directory. The paper figures used Arial on macOS; fonts affect label appearance and spacing. To check the rendered pixels as well, add `--check-figures` and select the original fonts. This optional check uses Poppler's `pdftoppm` and is sensitive to the TeX and font-rendering versions.
 
 Table S9 includes the original measurements and commands to repeat the timing and memory benchmark. Validation covered all 500 Table S12 fits, one replicate per main-figure design, and selected comparisons with the original method results. The full grid of ordinary simulations has not been rerun for this release. See the validation notes for the observed PGMM and NEBULA numerical differences.
 

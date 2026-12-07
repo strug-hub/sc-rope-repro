@@ -8,6 +8,8 @@ To inspect a figure or table, go directly to the [paper results](#paper-results)
 
 Use R 4.5.2, Bioconductor 3.21, Python 3.13, Git and an R-compatible C++ toolchain. Allow about 40 GB of free disk and 32 GB of RAM. The H5AD is 21.85 GB. From the top of the checkout, enter this directory with `cd hlca_coexpression`. Run the commands below from here.
 
+On Linux, building the locked R packages from source uses GNU Make, CMake, C/C++17 and Fortran compilers, and development headers for libcurl and OpenSSL. The Python reporting workflow can be run separately using the packages in [reporting/requirements.txt](reporting/requirements.txt).
+
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
@@ -72,7 +74,11 @@ To trace a new result back to the counts, see the four analysis stages in order.
 
 ## Verification
 
+The fit script checks the counts, donor IDs, offsets and design matrix against a SHA-256 checksum for each published input. If that checksum differs, it checks the entire input again with numerical design entries rounded to eight decimal places. Counts, IDs, offsets and design labels must still match exactly. Values on opposite sides of a rounding boundary fail this second check. The fit always uses the unrounded design matrix. The file `work/fit_input_audit.csv` records which inputs matched exactly. The `--check` option separately compares the fitted values and decisions against the paper.
+
 A clean run from the checksum-verified public H5AD reproduced all 4,312 compared fields across the initial and reported fits for the 49 primary pairs. This run used a previously downloaded H5AD and R dependencies. The sensitivity checks regenerated summaries from saved fits. Table S10 and both Figure 4 panels matched the paper files byte for byte when the panels used the original Arial fonts. The figure scripts use ReportLab’s bundled fonts by default. To reproduce the original typography, pass `--font-dir` to `scripts/report.py` with a folder containing Arial regular, bold and italic. [Primary run and sensitivity checks](validation/primary-clean-run.json) · [Fit comparison](validation/primary-fit-comparison.json)
+
+We also refit all 49 primary pairs from the same prepared inputs on macOS with R's reference BLAS in place of Apple Accelerate. All pairs gave the same test availability, fitting routes and BH decisions. Both Figure 4 panels and Table S10 passed their display checks. The largest absolute changes were 4.52 × 10⁻⁹ for a slope and 1.74 × 10⁻⁸ for an adjusted p-value. Some differences exceeded the relative tolerance in `scripts/verify.py`. A different numerical library can therefore trigger a verification error after the fits have been written. To check the displayed results from such a run, use the `scripts/report.py` and `reporting/check_displays.py` commands above.
 
 ## Data and software credits
 

@@ -1,4 +1,4 @@
-# Stage nested Mac benchmark inputs without fitting any models.
+# Prepare the benchmark inputs without fitting any models.
 script <- sub("^--file=", "", grep("^--file=", commandArgs(), value = TRUE))
 # Rscript on macOS can encode spaces in --file=, even when argv was quoted.
 if (!file.exists(script)) script <- gsub("~+~", " ", script, fixed = TRUE)
@@ -9,6 +9,10 @@ if (length(argv) != 2L || !(argv[[1L]] %in% as.character(1:3)) || !nzchar(argv[[
 replicate_id <- as.integer(argv[[1L]])
 destination <- path.expand(argv[[2L]])
 file_hash <- function(path) digest::digest(file = path, algo = "sha256")
+content_hash <- function(object) {
+    bytes <- serialize(object, NULL, version = 2, xdr = TRUE)
+    digest::digest(bytes, algo = "sha256", serialize = FALSE)
+}
 panel_name <- sprintf("P%d", replicate_id)
 reference <- jsonlite::read_json(file.path(root, "../panels/manifest.json"), simplifyVector = FALSE)[[panel_name]]
 prepare <- function(out) {
@@ -62,7 +66,9 @@ prepare <- function(out) {
     save_input <- function(object, stem) {
         path <- file.path(out, paste0(stem, ".rds"))
         saveRDS(object, path, compress = TRUE, version = 3)
-        stopifnot(identical(readRDS(path), object))
+        saved <- readRDS(path)
+        stopifnot(identical(saved, object),
+                  identical(content_hash(saved), reference$xdr_v2_sha256[[stem]]))
         list(file = basename(path), sha256 = file_hash(path), rows = nrow(object$count),
              cells = ncol(object$count), donors = length(unique(object$id)),
              gene_ids = rownames(object$count))
@@ -93,10 +99,7 @@ prepare <- function(out) {
                   identical(pb$id, args$id), identical(pb$z, as.numeric(args$pred[, "z"])))
         if (is.null(artifacts[[edge_key]])) artifacts[[edge_key]] <- save_input(pb, edge_key)
     }
-    for (key in names(artifacts)) {
-        stopifnot(artifacts[[key]]$sha256 == reference$workloads[[key]])
-    }
-    stopifnot(file_hash(file.path(out, "rng.rds")) == reference$method_rng_sha256)
+    stopifnot(identical(content_hash(readRDS(file.path(out, "rng.rds"))), reference$xdr_v2_sha256$rng))
     audit <- list(replicate = replicate_id, parent = source_case, replay = replay,
                   generated_x_max_abs_delta = max_x_delta, prepared = artifacts)
     jsonlite::write_json(audit, file.path(out, "audit.json"), pretty = TRUE, auto_unbox = TRUE, digits = NA)

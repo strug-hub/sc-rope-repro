@@ -18,7 +18,17 @@
       "cells40-edger": "08188d8ea643e7d85cf8c6db1178631a5504d9d6e78857c7c532c33f19498703",
       "genes20": "85fc45728fd93666050c977c14fdd7af7de1a03e059419c51be64d53a175c265"
     },
-    "method_rng_sha256": "2cc82cdcbbd86ef3f45891582211ee3da8777367d3a3575babbfeb63058f7d97"
+    "method_rng_sha256": "2cc82cdcbbd86ef3f45891582211ee3da8777367d3a3575babbfeb63058f7d97",
+    "xdr_v2_sha256": {
+      "reference": "78d64396247f597601e540e35b7a6a33e43e34c2008228dde56b5fe961ad70b1",
+      "reference-edger": "38539bdf39cdb3e72e5382663faf7f44fec87b874dae78ad0964cf321cc22c39",
+      "donors30": "6838d4805600623201fee886f1c466546b87e29cf497d70ef1aeccbfec8984c8",
+      "donors30-edger": "3201036d9309d874f49e81b9cedbfa5288233a95caa3a8c3021a5428a85dc5a7",
+      "cells40": "63fdd95e73197e93e4cb04d4fc4f7478b8fbe3ef901191d1bff6a85d0cf68d2d",
+      "cells40-edger": "35b8f6e36fa6b9898b03dadb36157ed12238eff918f12905ca3ec297ae9f7a90",
+      "genes20": "a264db5a5935e78479da9dfde4856a0d51269bd51413821180e6228e9fcec2c2",
+      "rng": "acf4dfa7b7585d2fdb5b5a6bccb43856ea053b4b41f68c18eaf052516a1ce51d"
+    }
   },
   "P2": {
     "parent_seed": 2026092220,
@@ -39,7 +49,17 @@
       "cells40-edger": "42976c3d5d8b96fbb837504f91594d32f252271cc9a9ff1860d74f732247f5da",
       "genes20": "fc95a929b98d6bbe8212478982a470e16f942ba2d12fa32c95910464741ea65a"
     },
-    "method_rng_sha256": "290d6a30c37e7045286f0cdc77bc8962200d33a6f9ede4c56e2760d3d0e45d6a"
+    "method_rng_sha256": "290d6a30c37e7045286f0cdc77bc8962200d33a6f9ede4c56e2760d3d0e45d6a",
+    "xdr_v2_sha256": {
+      "reference": "bff90670366fac8f0d67cfabd752aca19f5ebec795b7bb63c78e6e496ec24253",
+      "reference-edger": "f45657a038e363dbe720882e16df3fab1abd7897809e7988e3551d156935786b",
+      "donors30": "0f6edff2e452b2e69be08b662cc25f84397835dbb65d4941864549f7b6d6a913",
+      "donors30-edger": "9bcbb2ecfffb982cd28fbfc25d1ee529520445c1140fe75afb4f25eefdf3f50c",
+      "cells40": "fa6121a01712797ed09f2cb68f20a47bef503fe9f9588a0cc41c3cb91ff21311",
+      "cells40-edger": "dd884247772695defbecd57f31e7615d3ed8d64ab59cccdfbd1bee328e3d0307",
+      "genes20": "ae3398e7d82026162ffa02a3712b9a6f67448916d687f4332e6ccca56af47382",
+      "rng": "f73617674efb91ffcb19afbeaa8c4792aa1f0d0bc9b8537a3cbe2e1e8b2a60ff"
+    }
   },
   "P3": {
     "parent_seed": 2026092221,
@@ -60,6 +80,16 @@
       "cells40-edger": "a7aef2e618d3d6a6e1005258a7dea0bb7def029d0380979604bc1deb7c922af7",
       "genes20": "471b09082a928a8fb5cbfac60f3305ece3f2ddd5742822c2163065e579fd2ea5"
     },
-    "method_rng_sha256": "36899f9f68395688f0473cc35fbe7ebd741062b68136fe02778bcce76b4b64e1"
+    "method_rng_sha256": "36899f9f68395688f0473cc35fbe7ebd741062b68136fe02778bcce76b4b64e1",
+    "xdr_v2_sha256": {
+      "reference": "8a511e29b3fa8e1856df2c99f9b11872f1a2ff53d102981036d8883d0cff6e55",
+      "reference-edger": "a6668884ea5eee9fc27a393881e54f8ea286c803f4e0d034f22c81a51aa7aa70",
+      "donors30": "37ce21fdfe65c8b9d3606d06f35e83ae918a82d1030f80b215f6d8f3ced338c3",
+      "donors30-edger": "4a6c74fd608335509cc6288eeaf63d9b5989a7263b9ebd1dc55e7b49690ec9ec",
+      "cells40": "381590064655308774d4fda7a41115a580cc945c27e69920f81aa1402d722ffd",
+      "cells40-edger": "3fd57674f6557f44857da0e6899e883f990a79315d25e828cf02ed01fadd250f",
+      "genes20": "3cec7dcdcd990d006c28762225a78e164dc7cd393f2a5ddcb5f44db2ccaa2f25",
+      "rng": "4683ebce790c8a88fa1d9fa2f27ee841d7ed558e4adbb896fd29da400687da5d"
+    }
   }
 }

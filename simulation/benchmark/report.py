@@ -53,6 +53,8 @@ def measure_row(label, records):
 def make_table(calls, original=True):
     # Retain typography and the already published column definitions.
     header = (HERE / "code/table-header.tex").read_text()
+    if not original:
+        header = header.replace("Mac measurements", "measurements")
     lines = [header.rstrip()]
     for s, (n, c, g, title) in SETTINGS.items():
         lines.extend([r"\midrule", r"\multicolumn{5}{@{}l}{\itshape " +
@@ -92,10 +94,16 @@ def make_table(calls, original=True):
     lines.append(r"\end{minipage}\endgroup\end{table}")
     table = "\n".join(lines) + "\n"
     if not original:
+        platforms = {r.get("rss_backend") for r in calls.values()}
+        system = {"POSIX_GETRUSAGE_SELF_MACOS_BYTES": "macOS",
+                  "LINUX_PROC_STATUS_VMHWM_KIB": "Linux"}
+        if len(platforms) != 1 or next(iter(platforms)) not in system:
+            raise ValueError("Expected one supported memory measurement backend across all 69 calls")
+        platform_name = system[platforms.pop()]
         table = table.replace("PGMM used the same saved inputs in a later session on the same Mac.",
                               "All methods use the matched inputs for each panel.")
         table = table.replace("on an Apple M3 Max with 48~GiB (macOS 26.6.2, R~4.5.2)",
-                              "in this measurement run")
+                              f"on {platform_name} in this measurement run")
     return table
 
 

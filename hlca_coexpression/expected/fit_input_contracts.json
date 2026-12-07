@@ -2,6 +2,7 @@
   {
     "block_id": "B01_r0_reference_respiratory_basal_cell",
     "input_sha256": "68583d6b8c7f3c7d23a9c5a4d2426168aae0b069a6f5013f01771d386f522f57",
+    "design_rounded_input_sha256": "f4f914f6f797983f90ab9f3a3d36eafa1ca1253b53e7eff005905b4a4e218dcd",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -20,6 +21,7 @@
   {
     "block_id": "B07_r1_dataset_respiratory_basal_cell",
     "input_sha256": "9193966829a1a90921a0126c1e9b693f7b9fd1a3cba18f8ecb72beae511cdfcb",
+    "design_rounded_input_sha256": "341dd9ce0da8fea40e2ddd8ef29dfb6b912daab0cbcadd5d734435c9caac608b",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -38,6 +40,7 @@
   {
     "block_id": "B13_r2_quality_respiratory_basal_cell",
     "input_sha256": "d72366a776490b01b43259c34e61389ce0589bdf3843fc4e25624d547e1cc24e",
+    "design_rounded_input_sha256": "c01d08c4626084b6e65b73ac9f30c23680b36dc1dc9dac0e2dd04bf0242ccd8e",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -56,6 +59,7 @@
   {
     "block_id": "B25_r4_log_cftr_respiratory_basal_cell",
     "input_sha256": "d409a30c07e2ce226ad895f103f4b409032c221ffed5a43235ebc91c1eacf67d",
+    "design_rounded_input_sha256": "570045a835f0dcc8347b3ee699ed7f62fcc5b8870bc648e3395707fa24b88f62",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -74,6 +78,7 @@
   {
     "block_id": "R5_state_respiratory_basal_cell",
     "input_sha256": "a500758b04b0ea32bfe51a6a40c76b350995f9d061b853016c84aa7830f664ac",
+    "design_rounded_input_sha256": "5db746bc76e20c9c3745fa7fc1be59c949cbd60ea41e90796f99a0fd4b4f86df",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -92,6 +97,7 @@
   {
     "block_id": "S0_smoking_reference_respiratory_basal_cell",
     "input_sha256": "5c50a5b8575673fddfb0b8d5da7d74a04c8c690bd964636bdde8da25084db1d2",
+    "design_rounded_input_sha256": "a1eb4e54cea955dc45b49b1651d695644b0aec7f3f70bebe724881a0a9d4925a",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -110,6 +116,7 @@
   {
     "block_id": "S1_smoking_adjusted_respiratory_basal_cell",
     "input_sha256": "805c899a9de3922f4fd063b33294e8baffd93bbe8c721798060417f96345ccf8",
+    "design_rounded_input_sha256": "0f330d6fe1a3d8a57b2274815e6f9e2eb229ec6f55f554ffd9149ec51d6f6f41",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -128,6 +135,7 @@
   {
     "block_id": "B02_r0_reference_epithelial_cell_of_lower_respiratory_tract",
     "input_sha256": "ace0208eba4e446e0b56e1ed370f5d9a976a6513baf63be3b9604c8c4b08eb4e",
+    "design_rounded_input_sha256": "d06c7c8e4d703d959ce035931d9c6143cf56d65fd137be282f1f592f8766d91f",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -146,6 +154,7 @@
   {
     "block_id": "B08_r1_dataset_epithelial_cell_of_lower_respiratory_tract",
     "input_sha256": "8f0560f524aa0e972061c7882d21c85458df9b13e12f22b56974e9f0f6611002",
+    "design_rounded_input_sha256": "dc7e23c51effbf2ec1bf69a683b00821b0c293d54264090c6c9f07c56e41c4b5",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -164,6 +173,7 @@
   {
     "block_id": "B14_r2_quality_epithelial_cell_of_lower_respiratory_tract",
     "input_sha256": "45f0aa53189a229cb3d585106c3ae7d40c13adb703582141d3367e797cc2956f",
+    "design_rounded_input_sha256": "51c0ec0118375928461395dd2ced87e3b8546700a4274e21918f13940c25c0b2",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -182,6 +192,7 @@
   {
     "block_id": "B26_r4_log_cftr_epithelial_cell_of_lower_respiratory_tract",
     "input_sha256": "e74b3dd70ebd38f3a22bf191a422ec3dbfd41f6ab6b580378b6f9cc11e58267a",
+    "design_rounded_input_sha256": "07047819eb8aec5025cccef519434a080b384cd882954da699de0c3666fc5dd9",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -200,6 +211,7 @@
   {
     "block_id": "R5_state_epithelial_cell_of_lower_respiratory_tract",
     "input_sha256": "fae27b59e06909b5c35c80a8cf496ffcad1e5eaf5df40913f120354d51ff39f5",
+    "design_rounded_input_sha256": "08763fa356a1e87f398d56c5a41063ab88a2cd1f7fbb5c19058622caf89b6081",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -218,6 +230,7 @@
   {
     "block_id": "S0_smoking_reference_epithelial_cell_of_lower_respiratory_tract",
     "input_sha256": "4d08e9c20754d4f04ae7459088e4be5200231e1cc54a2538c05e0d5f2dad1a74",
+    "design_rounded_input_sha256": "fd10246fdcac8e1f9147dff6c6f5a6e979004871f0aec7523e76e01266f937b6",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -236,6 +249,7 @@
   {
     "block_id": "S1_smoking_adjusted_epithelial_cell_of_lower_respiratory_tract",
     "input_sha256": "4e7952c85f89ef5de2af947f438bf8c43559a326ff39f7c73589acbd5b236371",
+    "design_rounded_input_sha256": "02f75b1376cf781b8ff09099f09783cc44d294da81a8a88521da22dd64bc88fc",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -254,6 +268,7 @@
   {
     "block_id": "B03_r0_reference_club_cell",
     "input_sha256": "565ce42c3a6c0665369b2c1d64f9287630d47bd4db90c425c70871156f1994c5",
+    "design_rounded_input_sha256": "499f52d28b7a64b410181ef353bd2216a606ee79c5de3a3aab9c27742e6e0f8d",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -272,6 +287,7 @@
   {
     "block_id": "B09_r1_dataset_club_cell",
     "input_sha256": "bbc57a7bb2971474d34cecd675672e31aa33ca76052ffd79ac6b584a7f8a6655",
+    "design_rounded_input_sha256": "60fdfc5c40c6cfcffefcb06d394c0ec238d99f217455b559178c7a2eba916e2f",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -290,6 +306,7 @@
   {
     "block_id": "B15_r2_quality_club_cell",
     "input_sha256": "6fcfce36fcd0f7d32b42836c191dd669b180634b3ecea085c7701c1f2572fc70",
+    "design_rounded_input_sha256": "57e2e48d72c8536002ded1b7543df51bfdaa112758535bce0da1a2c092bbf791",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -308,6 +325,7 @@
   {
     "block_id": "B27_r4_log_cftr_club_cell",
     "input_sha256": "81c5e4c5c6b76fbb983b2759c3aca01d572d988442f6a01d250f1752e4620f76",
+    "design_rounded_input_sha256": "fc647cadf2cf0433c0ce787e2b46836c668957031ec6721c67532ba5dede58d6",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -326,6 +344,7 @@
   {
     "block_id": "R5_state_club_cell",
     "input_sha256": "86090805c0627bc0d98b054af16ff0d2975b0a5b76e81c11a7bb9f1f34de9e1b",
+    "design_rounded_input_sha256": "a15047f039671cdee3de369651799e8b4bc153a774b0efef06b80836111615bc",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -344,6 +363,7 @@
   {
     "block_id": "S0_smoking_reference_club_cell",
     "input_sha256": "901ba9fd325960827cbb5ca68b78abaaf26090bb9d34fbaa2177148f8b7f2af3",
+    "design_rounded_input_sha256": "f7783c69509f5e3cc08e41c8e91c2a49cb52a811fa7c72300b95a2e7a5233429",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -362,6 +382,7 @@
   {
     "block_id": "S1_smoking_adjusted_club_cell",
     "input_sha256": "6eecfcb8a6a58e0bd6a9e31739c6e667737be6a276f434325c4406f2c794f488",
+    "design_rounded_input_sha256": "fab81c1baad79a83bff3b246a61cbae25c9d1805b8e44d2c027dab756d337e49",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -380,6 +401,7 @@
   {
     "block_id": "B04_r0_reference_pulmonary_alveolar_type_2_cell",
     "input_sha256": "7cb3ece7c706c8f0fae124bac3f1ab9baca25d99e8c74e7cefbf89e439656cf4",
+    "design_rounded_input_sha256": "ff338e10d08accf462644c228b08053bbdea0f24bf9b884518fab95814db89fa",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -398,6 +420,7 @@
   {
     "block_id": "B10_r1_dataset_pulmonary_alveolar_type_2_cell",
     "input_sha256": "aa948601eef2a10f8766de800744240dabc5ffa75184ca87606eeca6852c8cfa",
+    "design_rounded_input_sha256": "67afb4fa43b46304a37a0f04c1bce2faf0fa58b47245de580c9ef3446da18c5e",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -416,6 +439,7 @@
   {
     "block_id": "B16_r2_quality_pulmonary_alveolar_type_2_cell",
     "input_sha256": "3b59d2a76216e05080a65e812acbc5eb5ef0ec4c73c1a7be87b9639c3e6f2949",
+    "design_rounded_input_sha256": "b37cc23ecb9d7b71493d167b4f4386a8fa31314e2d107e76b0614f36ad95f88e",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -434,6 +458,7 @@
   {
     "block_id": "B28_r4_log_cftr_pulmonary_alveolar_type_2_cell",
     "input_sha256": "4918c6f737fd2ec220501b387a0d14df99173e50f8e0305cbe478c04e3e1557c",
+    "design_rounded_input_sha256": "3e678905f8a645fc458aeb6e33d972067e00bb0a264d589cb044c71a9f529cd2",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -452,6 +477,7 @@
   {
     "block_id": "R5_state_pulmonary_alveolar_type_2_cell",
     "input_sha256": "77f33a17ba07a6eef5b0ad9b63f902ec499d1c9eb2f58e0fc094405f90789292",
+    "design_rounded_input_sha256": "805ffc3ab26da0809110088136741b4689321e50512ae29ad8b53c6ff8b3ab22",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -470,6 +496,7 @@
   {
     "block_id": "S0_smoking_reference_pulmonary_alveolar_type_2_cell",
     "input_sha256": "cf2fbf6e4e07d6507dcf91d6efe3922b60e24ada1187f65204782dff1998b5ea",
+    "design_rounded_input_sha256": "0d07207588b81bb55f00188202f29fb4779477f14774d01abbfa28c9e9cd0ac6",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -488,6 +515,7 @@
   {
     "block_id": "S1_smoking_adjusted_pulmonary_alveolar_type_2_cell",
     "input_sha256": "567bfc3f673acce026f7be5c3f65190b5548444f775e6d5f502ac84a644626b5",
+    "design_rounded_input_sha256": "3a66174f9d133605dc3109dc0d1b385d8fbf4f97e694d5e4c2b1520a87171c86",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -506,6 +534,7 @@
   {
     "block_id": "B05_r0_reference_epithelial_cell_of_alveolus_of_lung",
     "input_sha256": "308aa6a411c01ad1e0e7efafe955aa3240e0e53589812d719fe8a57245495842",
+    "design_rounded_input_sha256": "57af0716988b59d716a329f8e7ee8ca388e18cdec42931aa9708ce16a517759a",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -524,6 +553,7 @@
   {
     "block_id": "B11_r1_dataset_epithelial_cell_of_alveolus_of_lung",
     "input_sha256": "d09f119c8fae15fb1476948d7ee96b717d04d3e5fea70f50f14bb68d4bd60470",
+    "design_rounded_input_sha256": "7ac999b1307f8bae92baed4a1d26dd05b8ff2d6d31cde6bca2aed7f6584aeaa0",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -542,6 +572,7 @@
   {
     "block_id": "B17_r2_quality_epithelial_cell_of_alveolus_of_lung",
     "input_sha256": "eea701b27ea8582e1bb5d8d34067c0d7bf66e701c7e77f0277f78dbf48c7d96e",
+    "design_rounded_input_sha256": "5cef0abfa0ba2da6623c1625219e4d1ea63afc8f3077f74e6c68326e7935aeba",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -560,6 +591,7 @@
   {
     "block_id": "B29_r4_log_cftr_epithelial_cell_of_alveolus_of_lung",
     "input_sha256": "0af3d54dcd5770b89c7a735fbfed68f025b10d93dd42cfc50b1c976c6697bff6",
+    "design_rounded_input_sha256": "5045beee2a12f38cc84b761a31a59e567f4cebd0ccc1f124abc97c02deb36970",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -578,6 +610,7 @@
   {
     "block_id": "R5_state_epithelial_cell_of_alveolus_of_lung",
     "input_sha256": "cef57402143578149c4481b17e7ee16bbf48780c8ec9982ac09f4d47993c0bd6",
+    "design_rounded_input_sha256": "d67d0f9a915eef6171b25be12bc25d1e6acf31d6d9336f90760d2a3f1336fa70",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -596,6 +629,7 @@
   {
     "block_id": "S0_smoking_reference_epithelial_cell_of_alveolus_of_lung",
     "input_sha256": "fa4dd602125c8a58983580cf22c62150198fe8018d77e427cbb08b57c1b61e95",
+    "design_rounded_input_sha256": "2eed89f2b5d59e07ac252e891cee1c70bbb70164a51c41284f903f2177806d9b",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -614,6 +648,7 @@
   {
     "block_id": "S1_smoking_adjusted_epithelial_cell_of_alveolus_of_lung",
     "input_sha256": "d48fd8d9751ad97a0a26eb1935ba25f79e48caeaea48bae04f2dd9bdd6683210",
+    "design_rounded_input_sha256": "f95518d470696d171ccf681b319a0218318783b1ed0e36de0beb916bef1716c3",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -632,6 +667,7 @@
   {
     "block_id": "B06_r0_reference_ionocyte",
     "input_sha256": "b24d41c8c3f4d46b8d761b5e2d1259f236cfa3dae183aadd033b8d793d30385a",
+    "design_rounded_input_sha256": "0255450b5c13e2d69043742836bb8f40553f503b1e1eb5b37726d498657cdee9",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -650,6 +686,7 @@
   {
     "block_id": "B12_r1_dataset_ionocyte",
     "input_sha256": "8107c48048c8f3f5954f280aacf2f2ce13817b6fe26cb5eef9362aae8a9efe66",
+    "design_rounded_input_sha256": "48acb19c4a43fe94b6754716cb62455fd369e2e516e404c4063020e4f4549873",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -668,6 +705,7 @@
   {
     "block_id": "B18_r2_quality_ionocyte",
     "input_sha256": "6a5d6f083b7170f066bacbe905c29d667fe8d648b194a45045df2aebdfe1f06f",
+    "design_rounded_input_sha256": "3aff47f0f3164555f461ca7959753adc832b438e3779712b948805123bec3163",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -686,6 +724,7 @@
   {
     "block_id": "B30_r4_log_cftr_ionocyte",
     "input_sha256": "5e61554dfc9836cda448b45d3e4b7c481cfd159768d87bb5ee8bd09072772b9a",
+    "design_rounded_input_sha256": "84d893ce7da6ff34c3bc91400b8723b613139fb2275660f0dea5de2a0d83d60c",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -704,6 +743,7 @@
   {
     "block_id": "R5_state_ionocyte",
     "input_sha256": "68096181aae7bb43ff9e8127ecdc31355c8256c705604e6eed8d48ed2982dd4b",
+    "design_rounded_input_sha256": "d6c1e7e30e6ba59c3480a3947ef957a9fd413a58f857875f58b0e77a2c843bb4",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -722,6 +762,7 @@
   {
     "block_id": "S0_smoking_reference_ionocyte",
     "input_sha256": "e3a55e4d9d38e23e8bd30f2c766bd91eb1dac6b76597a49b968ce77e86451842",
+    "design_rounded_input_sha256": "e682e0ea33e1470d995b3bfc5edea2e427badc3f0d75926b74f785217e00fd8d",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
@@ -740,6 +781,7 @@
   {
     "block_id": "S1_smoking_adjusted_ionocyte",
     "input_sha256": "518de73a44f2356de87bd94ebfeca203834a7c9a36d52f205288a2cd99f51b04",
+    "design_rounded_input_sha256": "fd0fb159fd2d51ececaff464753e82868b42296a1991269fe5941fd2bc4274b1",
     "call_args": {
       "model": "LN",
       "ln_estimator": "joint_ln",
