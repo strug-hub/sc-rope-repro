@@ -11,9 +11,7 @@ Each workflow has its own package versions and installation instructions. You ca
 
 ## Linux and macOS
 
-The fitting workflows use R 4.5.2 and source builds of scRoPE 0.4.1. For the HLCA analysis use Python 3.13. On Linux, install a C/C++ and Fortran toolchain and the system libraries needed by the locked R packages. Simulation figures can use Liberation Sans or DejaVu Sans. Table S9 records timings and peak memory on the machine that runs it. Its published measurements were made on macOS. [Simulation setup](simulation/README.md#run-a-first-example) · [HLCA setup](hlca_coexpression/README.md#run-the-primary-analysis) · [Timing and memory](simulation/benchmark/README.md)
-
-The original simulation study included Linux runs. The combined workflows were checked on macOS. An on-demand Ubuntu 24.04 workflow rebuilds both sets of displays from saved results and checks the Linux memory measurement. Choose `all` to also fit one Table S12 dataset and compare both contrasts with the paper, or `reports-only` to skip that fit. A full refit of the public HLCA dataset on Linux remains unverified. [Ubuntu workflow](.github/workflows/linux.yml)
+On macOS and Ubuntu 24.04, we reproduced one Table S12 fit and rebuilt the simulation and HLCA figures and tables from saved results. [Ubuntu checks](.github/workflows/linux.yml)
 
 ## Find a paper result
 
