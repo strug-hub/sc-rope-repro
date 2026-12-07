@@ -1,6 +1,15 @@
 name: Check analyses on Ubuntu
 
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: Checks to run
+        type: choice
+        default: all
+        options:
+          - all
+          - reports-only
 
 permissions:
   contents: read
@@ -37,6 +46,7 @@ jobs:
           python reporting/check_displays.py --out outputs/saved
 
   simulation-fit:
+    if: inputs.scope != 'reports-only'
     runs-on: ubuntu-24.04
     env:
       OPENBLAS_NUM_THREADS: '1'

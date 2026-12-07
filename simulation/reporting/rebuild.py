@@ -25,6 +25,22 @@ def same(file, reference):
         raise ValueError(f"{file.name} differs from {reference.name}")
 
 
+def check_csv(rebuilt, reference):
+    with reference.open(encoding="utf-8", newline="") as f:
+        expected = list(csv.reader(f, strict=True))
+    with rebuilt.open(encoding="utf-8", newline="") as f:
+        observed = list(csv.reader(f, strict=True))
+    if len(observed) != len(expected):
+        raise ValueError(f"{rebuilt.name}: expected {len(expected)} rows including header, got {len(observed)}")
+    for row_number, (want, got) in enumerate(zip(expected, observed), start=1):
+        if len(want) != len(got):
+            raise ValueError(f"{rebuilt.name}, row {row_number}: expected {len(want)} fields, got {len(got)}")
+        for column, (value, actual) in enumerate(zip(want, got)):
+            if actual != value:
+                field = expected[0][column]
+                raise ValueError(f"{rebuilt.name}, row {row_number}, {field!r}: expected {value!r}, got {actual!r}")
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output",type=Path,help="New output directory")
@@ -46,9 +62,9 @@ def main():
         run("scope.py",tmp)
         run("estimation.py","--out",tmp)
         for subdir,name in (("calibration","Data-S1-calibration.csv"),("scope","data-s5-dispersion.csv")):
-            same(tmp/name,DATA/subdir/name)
+            check_csv(tmp/name,DATA/subdir/name)
         for p in (DATA/"estimation").glob("*.csv"):
-            same(tmp/p.name,p)
+            check_csv(tmp/p.name,p)
         run("donor_tests.py",tmp)
         run("hidden_variation.py",tmp)
         make_tables(tables,tmp)

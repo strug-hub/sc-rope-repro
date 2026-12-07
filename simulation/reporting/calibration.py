@@ -8,7 +8,6 @@ import gzip
 import math
 import re
 from pathlib import Path
-from statistics import NormalDist
 
 from reportlab.lib.colors import HexColor, white
 from reportlab.lib.pagesizes import letter
@@ -69,7 +68,8 @@ evidence = {}
 def wilson(k, n):
     if not n:
         return None, None
-    z = NormalDist().inv_cdf(.975)
+    # Fix the 97.5th normal percentile at the precision used in the published CSV.
+    z = 1.9599639845400534
     p = k / n
     d = 1 + z*z/n
     mid = (p + z*z/(2*n))/d
