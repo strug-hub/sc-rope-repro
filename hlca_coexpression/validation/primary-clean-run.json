@@ -1,0 +1,148 @@
+{
+  "test": "HLCA primary analysis from the public H5AD snapshot",
+  "completed_utc": "2026-12-07T16:10:58.616699+00:00",
+  "status": "passed",
+  "initial_state": "Fresh temporary analysis directory with no prior counts, designs, fits or derived results. Rebuilt and verified raw preprocessing, then the driver verified that preprocessing in-place before building designs and fitting all six blocks.",
+  "data_access": "Existing read-only local copy of the public snapshot, verified by complete SHA-256 in this run. The original acquisition record reports an independent matching public download. No new download was needed.",
+  "software_setup": "Copied the 57 pinned R dependencies into a separate empty R library and used the existing pinned Python environment. Compiled the scRoPE release from the SHA-verified git archive in the clean directory. The online restore was not retested.",
+  "software": {
+    "R": "4.5.2",
+    "Bioconductor": "3.21",
+    "locked_R_packages": 57,
+    "scRoPE": "0.4.1",
+    "release_commit": "c87c9069b5d8ebb2e43fd802c6c9827cba5f789e",
+    "source_sha256": "241cd051ca21909152ef593776b19cb60176b913946445f7085a4ccee5950d1d",
+    "python": "3.13.3",
+    "preprocessing_packages": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "h5py": "3.14.0"
+    }
+  },
+  "raw_and_QC": {
+    "raw_sha256": "868539295071fc3128ee99b271cf5e8f9cb861370005d2dcd0aec6a663331351",
+    "raw_cells": 2282447,
+    "raw_genes": 56239,
+    "cells_post_qc": 1083664,
+    "genes_post_qc": 27614,
+    "healthy_core_epithelial_cells": 250149,
+    "donors": 102
+  },
+  "top_10_cell_types": 10,
+  "cells_in_top_10": 240643,
+  "screened_pairs": 130,
+  "expression_eligible": 49,
+  "count_matrix": {
+    "count_content_sha256": "89dfb5a73180a924da114f05893a582ea95ac213154be245271acf2c0720f511",
+    "cell_count": 250149,
+    "gene_count": 27614,
+    "donors": 102
+  },
+  "primary_designs": {
+    "completed_utc": "2026-12-07 16:09:47 UTC",
+    "blocks": 6,
+    "requests": 49,
+    "exact_design_hashes": 6,
+    "all_cell_donor_offset_hashes_equal": true
+  },
+  "verified_fit_inputs": {
+    "B01_r0_reference_respiratory_basal_cell": "68583d6b8c7f3c7d23a9c5a4d2426168aae0b069a6f5013f01771d386f522f57",
+    "B02_r0_reference_epithelial_cell_of_lower_respiratory_tract": "ace0208eba4e446e0b56e1ed370f5d9a976a6513baf63be3b9604c8c4b08eb4e",
+    "B03_r0_reference_club_cell": "565ce42c3a6c0665369b2c1d64f9287630d47bd4db90c425c70871156f1994c5",
+    "B04_r0_reference_pulmonary_alveolar_type_2_cell": "7cb3ece7c706c8f0fae124bac3f1ab9baca25d99e8c74e7cefbf89e439656cf4",
+    "B05_r0_reference_epithelial_cell_of_alveolus_of_lung": "308aa6a411c01ad1e0e7efafe955aa3240e0e53589812d719fe8a57245495842",
+    "B06_r0_reference_ionocyte": "b24d41c8c3f4d46b8d761b5e2d1259f236cfa3dae183aadd033b8d793d30385a"
+  },
+  "fresh_fit_seconds_by_block": {
+    "B01_r0_reference_respiratory_basal_cell": 23.75,
+    "B02_r0_reference_epithelial_cell_of_lower_respiratory_tract": 2.423,
+    "B03_r0_reference_club_cell": 13.246,
+    "B04_r0_reference_pulmonary_alveolar_type_2_cell": 15.933,
+    "B05_r0_reference_epithelial_cell_of_alveolus_of_lung": 3.76,
+    "B06_r0_reference_ionocyte": 1.506
+  },
+  "preprocessing_seconds_excluding_input_hash": 264.3626832962036,
+  "historical_comparison": {
+    "result": "pass",
+    "result_rows": 98,
+    "fields_compared": 4312,
+    "primary": {
+      "pairs": 49,
+      "both_tests_available": 49,
+      "native": 38,
+      "recovered": 11,
+      "robust_BH": 18,
+      "model_BH": 21,
+      "robust_se_larger": 31
+    },
+    "max_absolute_differences": {
+      "beta": 0.0,
+      "robust_se": 0.0,
+      "p": 0.0,
+      "model_se": 0.0,
+      "model_p": 0.0,
+      "predictor_iqr": 0.0,
+      "p_for_BH": 0.0,
+      "q_global49": 0.0,
+      "model_q_common49": 0.0,
+      "robust_q_common49": 0.0,
+      "ci_lower": 0.0,
+      "ci_upper": 0.0,
+      "model_ci_lower": 0.0,
+      "model_ci_upper": 0.0,
+      "beta_per_iqr": 0.0,
+      "se_per_iqr": 0.0,
+      "ci_lower_per_iqr": 0.0,
+      "ci_upper_per_iqr": 0.0,
+      "robust_model_se_ratio": 0.0,
+      "fixed_donor_variance": 0.0,
+      "fixed_cell_overdispersion": 0.0
+    },
+    "relative_tolerance": 1e-08,
+    "absolute_tolerance": 1e-10,
+    "probability_absolute_tolerance": 1e-300
+  },
+  "display_comparison": {
+    "hlca-primary-results.tex": {
+      "reference_sha256": "8cbae5a2fdbc7232a94e1a6407e78742ec24897c568c76205aeece768190dad4",
+      "rerun_sha256": "8cbae5a2fdbc7232a94e1a6407e78742ec24897c568c76205aeece768190dad4",
+      "byte_identical": true
+    },
+    "association-map.pdf": {
+      "reference_sha256": "c098339b3f454a846697885969677ca801c9bb10cd1f875fa384acee519f0247",
+      "rerun_sha256": "c098339b3f454a846697885969677ca801c9bb10cd1f875fa384acee519f0247",
+      "byte_identical": true,
+      "identical_150_dpi_raster_sha256": "59fde66516f31f79b5ba2e89aefa02a8472cb060b3532936173751a268c38c8d"
+    },
+    "same-fit-uncertainty.pdf": {
+      "reference_sha256": "4f9590674661a881952c7edb190cfa01c8426328d0693098e13295d65f8cfe0d",
+      "rerun_sha256": "4f9590674661a881952c7edb190cfa01c8426328d0693098e13295d65f8cfe0d",
+      "byte_identical": true,
+      "identical_150_dpi_raster_sha256": "e408538a2ad8f1e62d2123033bbdb584bb0916698c4678dfa3e201707e6d84d8"
+    }
+  },
+  "additional_saved_fit_check": {
+    "refitted": false,
+    "source": "42 archived fit checkpoints, separate temporary summary directory",
+    "scope": "03_summarize.R --all and verify.py --all",
+    "rows": 686,
+    "field_comparisons": 30184,
+    "status": "passed"
+  },
+  "warnings": {
+    "same_as_reference": true,
+    "entries": [
+      {
+        "block_id": "B05_r0_reference_epithelial_cell_of_alveolus_of_lung",
+        "specification_id": "R0_reference",
+        "warning": "scRoPE LN recovery: 4/7 genes recovered; robust coefficient Wald available for all coefficients in 4 genes, partially in 3; 0 point-only and 0 unavailable. See availability and coefficient_availability. Model coefficient Wald available for all coefficients in 4 genes, partially in 3. Native inference incomplete before recovery in 4 genes; recovery attempted for 4 (0 failed, 0 incomplete). Recovered targets are route-specific; selection adjustment and general finite-sample calibration are not established."
+      },
+      {
+        "block_id": "B06_r0_reference_ionocyte",
+        "specification_id": "R0_reference",
+        "warning": "scRoPE LN recovery: 7/8 genes recovered; robust coefficient Wald available for all coefficients in 8 genes, partially in 0; 0 point-only and 0 unavailable. See availability and coefficient_availability. Model coefficient Wald available for all coefficients in 8 genes, partially in 0. Native inference incomplete before recovery in 7 genes; recovery attempted for 7 (0 failed, 0 incomplete). Recovered targets are route-specific; selection adjustment and general finite-sample calibration are not established."
+      }
+    ]
+  },
+  "cached_input_verification": "The final downloader independently rechecked the entire snapshot and the reader verified its freshly prepared outputs with Python -O (assertions disabled)."
+}

@@ -1,0 +1,15 @@
+"specification_id","arm","requested","available","native","recovered","unavailable","BH49_below_005"
+"R0_reference","v041_native",49,38,38,0,11,16
+"R0_reference","v041_selected",49,49,38,11,0,18
+"R1_dataset","v041_native",49,15,15,0,34,7
+"R1_dataset","v041_selected",49,26,15,11,23,9
+"R2_quality","v041_native",49,38,38,0,11,17
+"R2_quality","v041_selected",49,49,38,11,0,19
+"R4_log_cftr","v041_native",49,38,38,0,11,16
+"R4_log_cftr","v041_selected",49,49,38,11,0,19
+"R5_state","v041_native",49,36,36,0,13,6
+"R5_state","v041_selected",49,49,36,13,0,6
+"S0_smoking_reference","v041_native",49,36,36,0,13,16
+"S0_smoking_reference","v041_selected",49,49,36,13,0,19
+"S1_smoking_adjusted","v041_native",49,37,37,0,12,16
+"S1_smoking_adjusted","v041_selected",49,49,37,12,0,19

@@ -1,81 +1,28 @@
-# sc-RoPE Manuscript Reproducibility
+# sc-RoPE simulations and Human Lung Cell Atlas analysis
 
-Reproducibility repository for the manuscript:
+This repository accompanies *sc-RoPE: Robust inference for multi-donor single-cell RNA-sequencing analysis*. It contains the simulation study and the analysis of co-expression between CFTR and candidate modifier genes in the Human Lung Cell Atlas (HLCA). Both workflows use version 0.4.1 of the [scRoPE R package](https://github.com/strug-hub/scRoPE/tree/v0.4.1).
 
-**"sc-RoPE: Robust inference for multi-donor single-cell RNA-sequencing analysis"**
+## Get started
 
-This repository contains two workflows:
+- **Simulations.** From the top of the checkout, run `cd simulation`. The first example generates two datasets and fits two models to each. A second example shows how the same four fresh fits produce a Table S2 row and a Figure S2B point. [Simulation setup and commands](simulation/README.md) · [Worked figure and table example](simulation/docs/from-fits-to-displays.md)
+- **HLCA.** From the top of the checkout, run `cd hlca_coexpression`. To inspect the results quickly, use the saved fits to regenerate the figures, tables and workbook. To fit the models yourself, start with the public H5AD and follow the primary analysis for all 49 eligible gene–cell-type pairs. [Regenerate the displays](hlca_coexpression/README.md#paper-results) · [Run from the public data](hlca_coexpression/README.md#run-the-primary-analysis)
 
-- `simulation/`: simulation generation and manuscript figure regeneration
-- `hlca_coexpression/`: HLCA CFTR co-expression analysis and output tables/figures
+Each workflow has its own package versions and installation instructions. You can run either one independently.
 
-## scRoPE Package
+## Find a paper result
 
-The core method package is maintained at:
+| Paper result | What it covers | Where to start |
+|---|---|---|
+| Figures 1–3 | Simulation settings, null rejection and detection | [Figure commands](simulation/README.md#reproduce-a-paper-result) |
+| Figure 4 and Table 1 | Primary CFTR associations and estimates for alveolar type 2 cells | [HLCA figures and tables](hlca_coexpression/README.md#paper-results) |
+| Figures S1–S5 and Tables S2–S8 | Calibration, precision, method comparisons and test availability | [From fits to displays](simulation/docs/from-fits-to-displays.md) · [Designs and source files](simulation/docs/displays.tsv) |
+| Table S9 | Runtime and peak memory | [Benchmark](simulation/benchmark/README.md) |
+| Figure S6, Tables S10–S11 and the accompanying workbook | HLCA pair-level estimates and sensitivity analyses | [HLCA figures and tables](hlca_coexpression/README.md#paper-results) |
+| Table S12 | Joint predictor-dependent dispersion | [Generate, fit and check the 500 replicates](simulation/table-s12/README.md) |
+| Table S13 | Small-sample Wald comparisons | [Table command](simulation/README.md#reproduce-a-paper-result) |
 
-- https://github.com/strug-hub/scRoPE
+Supplementary Table S1 is the analytical two-cell counterexample in the supplement.
 
-Typical R installation:
+## Versions and licenses
 
-```r
-install.packages("remotes")
-remotes::install_github("strug-hub/scRoPE")
-```
-
-See the package repository for full installation and dependency instructions.
-
-## Repository Layout
-
-- `simulation/`
-  - Quick demo and full simulation-to-figure workflow
-  - Main entry points: `scripts/run_quickstart_demo.sh`, `scripts/run_pdf_workflow.sh`
-- `hlca_coexpression/`
-  - HLCA raw data -> QC -> co-expression -> manuscript outputs
-  - Main entry point: `scripts/run_reproduce_A_S2.sh`
-
-Each module has a detailed local guide:
-
-- `simulation/README.md`
-- `hlca_coexpression/README.md`
-
-## Reproducing Results
-
-### 1) Simulation module
-
-Run from `simulation/`:
-
-```bash
-./scripts/run_quickstart_demo.sh
-```
-
-For full figure regeneration from prepared simulation inputs:
-
-```bash
-./scripts/run_pdf_workflow.sh
-```
-
-### 2) HLCA co-expression module
-
-Run from `hlca_coexpression/`:
-
-1. Download the HLCA `.h5ad` file (see module README).
-2. Configure `config/paths.yml`.
-3. Run:
-
-```bash
-bash scripts/run_reproduce_A_S2.sh --config config/paths.yml --analysis config/analysis.yml
-```
-
-## Outputs
-
-- Simulation figures: `simulation/figs/dual/...`
-- Co-expression outputs: `hlca_coexpression/out/co-ex/A_S2/...`
-
-## Notes
-
-- Large/generated files are intentionally ignored by `.gitignore` rules.
-- This repository is intended to be a clean manuscript reproducibility entry point.
-
-## License
-
-This combined repository is released under **GNU GPL-2.0**. See the top-level `LICENSE`.
+The [original submission](https://github.com/strug-hub/sc-rope-repro/tree/d40bb8ba10fe45bcc72ab537102c9f2bc13cb857) is preserved at Git tag `original-submission`. The current workflows document their software versions and checks separately. [Simulation verification](simulation/docs/reproducibility.md) · [HLCA verification](hlca_coexpression/README.md#verification) · [Code licenses and data terms](LICENSE)

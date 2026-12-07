@@ -1,0 +1,15 @@
+scope,workflow,clock,source,route,declared_target,selection_adjusted,distinct_calls
+FOCAL,JLN_PRIMARY,FOCAL_WALD,native,ordinary_jln,native_estimator,FALSE,239970
+FOCAL,JLN_PRIMARY,FOCAL_DIAGNOSTIC_AUGMENTED,native,ordinary_jln,native_estimator,FALSE,48092
+FOCAL,JLN_PRIMARY,FOCAL_DIAGNOSTIC_AUGMENTED,unavailable,withheld,unavailable,FALSE,2
+FOCAL,CORRECTED_HL,FOCAL_WALD,native,native,native_estimator,FALSE,19012
+FOCAL,PGMM,FOCAL_WALD,native,native,native_estimator,FALSE,141951
+FOCAL,PGMM,FOCAL_WALD,recovery,certified_free_refit,regular_working_equation_target,FALSE,47
+FOCAL,PGMM,FOCAL_WALD,unavailable,withheld,unavailable,FALSE,2
+FOCAL,CORRECTED_HL,FOCAL_DIAGNOSTIC_AUGMENTED,native,native,native_estimator,FALSE,3
+FULL_PANEL,JLN_PRIMARY,FULL_PANEL_WALD,native,ordinary_jln,native_estimator,FALSE,21
+FULL_PANEL,PGMM,FULL_PANEL_WALD,native,native,native_estimator,FALSE,21
+FULL_PANEL,CORRECTED_HL,FULL_PANEL_WALD,native,native,native_estimator,FALSE,21
+FOCAL,JLN_PRIMARY,FOCAL_DIAGNOSTIC_AUGMENTED,"","","",,16
+FOCAL,JLN_PRIMARY,FOCAL_WALD,"","","",,30
+FOCAL,CORRECTED_HL,FOCAL_WALD,"","","",,3

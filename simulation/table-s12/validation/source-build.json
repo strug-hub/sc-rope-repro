@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "fit_input_hashes_matched": 500,
+  "public_fit_records": 500,
+  "contrasts_compared": 1000,
+  "absolute_tolerance": 1e-08,
+  "maximum_absolute_errors": {
+    "beta": 4.9960036108132e-16,
+    "model_se": 4.16333634234434e-16,
+    "robust_se": 4.9960036108132e-16,
+    "model_p_value": 4.9960036108132e-16,
+    "p_value": 4.9960036108132e-16
+  },
+  "manuscript_body_cells_matched": 18,
+  "printed_table_matches": true,
+  "R": "4.5.2",
+  "scRoPE": "0.4.1",
+  "date": "2026-12-07",
+  "clean_source_build": true,
+  "source_archive_sha256": "241cd051ca21909152ef593776b19cb60176b913946445f7085a4ccee5950d1d",
+  "installed_binary_sha256": "9da45ab3ccf3b6cb9d1f0447805d6fb7d6c0d0cc7b2ad547c6f0e7e21f8148ee",
+  "workers": 4,
+  "fitting_elapsed_seconds": 603,
+  "original_fits_compared_directly": 500,
+  "exact_numeric_fields_per_contrast": [
+    "beta",
+    "model_se",
+    "robust_se",
+    "model_p_value",
+    "p_value"
+  ],
+  "numeric_table_sha256": "d98e287bac7adc3869bd3f86950432bf94636469a0c2e9a34afc6d540614e674",
+  "rendered_table_sha256": "0e42e6f745da9094025e55fd0db595baf0bb11340e764055b8dafa1d1f0c9bdf"
+}

@@ -1,0 +1,86 @@
+[
+  [
+    "HLCA pair-level results",
+    "CFTR associations in the Human Lung Cell Atlas"
+  ],
+  [
+    "Pair results",
+    "One row per eligible gene–cell-type pair and analysis, using the selected scRoPE v0.4.1 JLN fit. Filter by modifier, cell type, or analysis."
+  ],
+  [
+    "Expression screen",
+    "One row per candidate pair. Both genes had to be detected in more than 5% of cells in the cell type. Only eligible pairs have an assigned pair ID."
+  ],
+  [
+    "Estimates and tests",
+    "The CFTR rate is CFTR UMIs per 1,000 total UMIs. Slopes are within-donor log fold changes in expected modifier count per unit of the predictor."
+  ],
+  [
+    "Confidence intervals",
+    "Both sets of intervals are pointwise 95% Wald intervals on the slope scale. The model-based and donor-robust tests use the same fitted slope."
+  ],
+  [
+    "Multiple testing",
+    "Each procedure uses Benjamini–Hochberg adjustment across the fixed 49 pairs per analysis. A robust result is called significant when q < 0.05."
+  ],
+  [
+    "Missing results",
+    "Unavailable tests contribute one internally to multiplicity adjustment. Their estimates, SEs, intervals, p-values and q-values are blank here."
+  ],
+  [
+    "Primary",
+    "Adjusts for sex and anatomical region score. Within each cell type the CFTR rate is centered by donor. The offset uses the complete raw-count library size."
+  ],
+  [
+    "Dataset indicators",
+    "Adds dataset indicators to the primary design."
+  ],
+  [
+    "Cell quality",
+    "Adds donor-centered and scaled log detected-gene count and mitochondrial percentage."
+  ],
+  [
+    "Log-transformed CFTR",
+    "Uses log(1 + CFTR rate) before donor centering. Its raw slope has different units from the other six analyses."
+  ],
+  [
+    "Expression PCs",
+    "Adds three expression principal components computed within cell type after excluding CFTR and the candidate modifiers."
+  ],
+  [
+    "Smoking-known reference",
+    "Primary model restricted to donors with known, consistent smoking status."
+  ],
+  [
+    "Smoking indicators",
+    "Adds former- and active-smoking indicators to the smoking-known reference, using never smokers as the reference category."
+  ],
+  [
+    "Fit source and route",
+    "Native denotes an accepted pre-recovery fit. Recovery denotes a result added by the recovery procedure. Withheld means that no test was reported."
+  ],
+  [
+    "Working targets",
+    "native_estimator denotes the regular fit. fixed_mask_epsilon_working_target fixes the indicated dispersion(s) near zero. identifiable_limiting_face_working_target denotes an identifiable limiting fit."
+  ],
+  [
+    "Search warnings",
+    "intended_interior_branch_unresolved_search flags a returned estimate with unresolved search uncertainty. Inference is conditional on the selected route."
+  ],
+  [
+    "Fixed dispersions",
+    "In route codes v is donor variance and phi is cell overdispersion. Fixed values are recorded when the release reports them."
+  ],
+  [
+    "Failure reasons",
+    "The fit and recovery reason fields retain release codes. competitive_hard_stop_candidate is the initial stop. The recovery field identifies why the attempted recovery did not yield a reportable test."
+  ],
+  [
+    "Ionocytes",
+    "The primary analysis includes 439 cells among 48 donors, with a median of five cells per donor. Interpret estimates for this cell type as exploratory."
+  ],
+  [
+    "Source",
+    "Frozen scRoPE v0.4.1 HLCA release: results_long_686.csv (v041_selected arm), recovery_routes_343.csv and eligibility_130.csv. Primary rows were checked against R0_selected_49.csv."
+  ]
+]

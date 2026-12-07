@@ -1,0 +1,13 @@
+"arm","comparison","reference_available","comparison_available","common_available","route_changed","sign_changes","reference_BH","reference_BH_still_available","reference_BH_retained","reference_BH_unavailable","median_abs_beta_IQR_change","median_SE_IQR_ratio","max_abs_beta_IQR_change"
+"v041_native","R0_reference__to__R1_dataset",38,15,15,0,0,16,7,7,9,5.9204791240945e-05,1.00046392911601,0.00115622271118952
+"v041_native","R0_reference__to__R2_quality",38,38,38,0,3,16,16,16,0,0.000477646535200989,0.996573765357993,0.0155868633517487
+"v041_native","R0_reference__to__R4_log_cftr",38,38,38,0,1,16,16,16,0,0.000466718736241172,1.05094337126881,0.066018905247135
+"v041_native","R0_reference__to__R5_state",38,36,36,0,6,16,16,5,0,0.00265331597415733,0.911372073881326,0.0254381885650426
+"v041_native","R0_reference__to__S0_smoking_reference",38,36,36,0,2,16,16,16,0,0.000800673972381044,1.06011935010579,0.0152452645419682
+"v041_native","S0_smoking_reference__to__S1_smoking_adjusted",36,37,36,0,0,16,16,16,0,5.56789216378029e-06,0.999877316022406,0.000448252974021618
+"v041_selected","R0_reference__to__R1_dataset",49,26,26,11,0,18,9,9,9,0.000100620094089107,0.998825872034828,0.0350556502829579
+"v041_selected","R0_reference__to__R2_quality",49,49,49,1,3,18,18,18,0,0.000719044928631849,0.996434672967734,0.117079019911926
+"v041_selected","R0_reference__to__R4_log_cftr",49,49,49,1,1,18,18,18,0,0.000808914376754578,1.05536021707538,0.515567494253057
+"v041_selected","R0_reference__to__R5_state",49,49,49,2,7,18,18,5,0,0.00543845780571695,0.936088355649999,0.167288330377816
+"v041_selected","R0_reference__to__S0_smoking_reference",49,49,49,4,5,18,18,17,0,0.0015788735098142,1.08263862418795,0.460588390512474
+"v041_selected","S0_smoking_reference__to__S1_smoking_adjusted",49,49,49,3,0,19,19,19,0,2.67276840472536e-05,0.999664050330137,0.0419639763470997

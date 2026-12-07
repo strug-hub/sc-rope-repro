@@ -1,0 +1,9 @@
+{
+  "package": "scRoPE",
+  "version": "0.4.1",
+  "tag": "v0.4.1",
+  "commit": "c87c9069b5d8ebb2e43fd802c6c9827cba5f789e",
+  "tree": "e0bac5f265bc233249fcc23036a085b545c867ac",
+  "source_url": "https://github.com/strug-hub/scRoPE.git",
+  "source_sha256": "241cd051ca21909152ef593776b19cb60176b913946445f7085a4ccee5950d1d"
+}

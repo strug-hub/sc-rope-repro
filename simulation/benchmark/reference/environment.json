@@ -1,0 +1,58 @@
+{
+  "baseline_protocol_sha256": "cb04ff295207947e6b016875e1243b47f9d4c22ea2ad0abf74681d9485d31d18",
+  "baseline_environment": {
+    "commit": "c87c9069b5d8ebb2e43fd802c6c9827cba5f789e",
+    "macOS": "26.6.2",
+    "architecture": "arm64",
+    "software": {
+      "R": "R version 4.5.2 (2025-10-31)",
+      "blas": "Apple Accelerate",
+      "packages": {
+        "scRoPE": "0.4.1",
+        "nebula": "1.5.3",
+        "edgeR": "4.6.1",
+        "limma": "3.64.0",
+        "Matrix": "1.7.4",
+        "locfit": "1.5.9.12",
+        "statmod": "1.5.0",
+        "future": "1.80.0"
+      }
+    },
+    "scripts": {
+      "draft-worker.R": "e9e41aa6f311310366815aca7c18a072ac8f5280327863867edd61577cc09cda",
+      "prepare-inputs.R": "9a869e21f76ce9c8cc27c1088451efa160dd730d0431f53b6f3462b86f876830",
+      "edger.R": "ccb5e67c906674100d15397e9b6e8cc3910125353b6a1ab5845b35425056e4ac",
+      "nebula.R": "2b7af49e920d7a0b7a867489048a82c6b4deeebd0a72311bfa6a6bc3fa3f03f8",
+      "adapter.R": "2e3adb5ea9b144cf8a0c9b0e4c49c9d08b5cfe94f06eef268949bbaac8c50b9c",
+      "memory.R": "34f6fa88abe1292ae634a3d2b5b1f8fd5321066e4aad9ad8ed7b4dcf39fc1fc4",
+      "scrope_memory.c": "8ca715d0f2789dd746ce5ec62bdb62a25c006eb7d3679526bbf3918af07f9a6f",
+      "focused_generator.R": "84e766e4397c23ca32e606287169775de30f1ca2773cc837da187b3b1aca582f",
+      "focused_extractors.R": "4281f16f3a232eaa3f20e03f3965a8c09f4835e4579d461cf695df7ad51eab24",
+      "archive/nebula_adapter.R": "fa695836bc39aa9d72722c8603cfca6df3171a4761ea3d0fce8cf1adcf739939"
+    },
+    "thread_limits": {
+      "VECLIB_MAXIMUM_THREADS": 1,
+      "OPENBLAS_NUM_THREADS": 1,
+      "OMP_NUM_THREADS": 1,
+      "OMP_THREAD_LIMIT": 1,
+      "MKL_NUM_THREADS": 1,
+      "BLIS_NUM_THREADS": 1,
+      "RCPP_PARALLEL_NUM_THREADS": 1
+    }
+  },
+  "worker_sha256": "a54ee9b9b9759d6fd9410e07676d78793365fa296d06e799f0e5829c12f9b2c3",
+  "archived_pgmm_configs": {
+    "1": [
+      "449222",
+      "c464aad20c76f6a97a925735e381aa945a787dc4b3e8309c875a8a3d33d9a9f3"
+    ],
+    "2": [
+      "449226",
+      "7342c3753580066cffbcc9456af8c3b868fb7d45e9b4b66ad1342736c8344b74"
+    ],
+    "3": [
+      "449230",
+      "0c5ea06f1f693bbbe8db78345c43c6b1f5316028e805f5c946d7926f3dd619fd"
+    ]
+  }
+}

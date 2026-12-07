@@ -1,0 +1,40 @@
+{
+  "result": "pass",
+  "result_rows": 98,
+  "fields_compared": 4312,
+  "primary": {
+    "pairs": 49,
+    "both_tests_available": 49,
+    "native": 38,
+    "recovered": 11,
+    "robust_BH": 18,
+    "model_BH": 21,
+    "robust_se_larger": 31
+  },
+  "max_absolute_differences": {
+    "beta": 0.0,
+    "robust_se": 0.0,
+    "p": 0.0,
+    "model_se": 0.0,
+    "model_p": 0.0,
+    "predictor_iqr": 0.0,
+    "p_for_BH": 0.0,
+    "q_global49": 0.0,
+    "model_q_common49": 0.0,
+    "robust_q_common49": 0.0,
+    "ci_lower": 0.0,
+    "ci_upper": 0.0,
+    "model_ci_lower": 0.0,
+    "model_ci_upper": 0.0,
+    "beta_per_iqr": 0.0,
+    "se_per_iqr": 0.0,
+    "ci_lower_per_iqr": 0.0,
+    "ci_upper_per_iqr": 0.0,
+    "robust_model_se_ratio": 0.0,
+    "fixed_donor_variance": 0.0,
+    "fixed_cell_overdispersion": 0.0
+  },
+  "relative_tolerance": 1e-08,
+  "absolute_tolerance": 1e-10,
+  "probability_absolute_tolerance": 1e-300
+}

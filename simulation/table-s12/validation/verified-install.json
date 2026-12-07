@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "fit_input_hashes_matched": 500,
+  "public_fit_records": 500,
+  "contrasts_compared": 1000,
+  "absolute_tolerance": 1e-08,
+  "maximum_absolute_errors": {
+    "beta": 4.9960036108132e-16,
+    "model_se": 4.16333634234434e-16,
+    "robust_se": 4.9960036108132e-16,
+    "model_p_value": 4.9960036108132e-16,
+    "p_value": 4.9960036108132e-16
+  },
+  "manuscript_body_cells_matched": 18,
+  "printed_table_matches": true,
+  "R": "4.5.2",
+  "scRoPE": "0.4.1"
+}

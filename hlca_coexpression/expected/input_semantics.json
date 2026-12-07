@@ -1,0 +1,8 @@
+{
+  "count_content_sha256": "89dfb5a73180a924da114f05893a582ea95ac213154be245271acf2c0720f511",
+  "n_genes": 27614,
+  "n_cells": 250149,
+  "nnz": 507406198,
+  "zero_entries": 0,
+  "algorithm": "R digest SHA-256, serialized list(dim,i,p,x,rows,cells), R 4.5.2 / digest 0.6.39"
+}

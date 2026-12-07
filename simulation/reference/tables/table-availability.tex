@@ -1,0 +1,50 @@
+\begin{table}[p]
+\centering
+\caption{Availability of simulation tests and outcomes of ordinary sc-RoPE fits.}\label{tab:sim-availability}
+\begingroup\fontsize{9}{11}\selectfont\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.12}
+\providecommand{\SimHead}[1]{#1}\providecommand{\SimRobust}[1]{#1}
+\noindent\makebox[\linewidth][l]{\SimHead{\textit{A. Ordinary Wald and pseudobulk tests in settings with missing results}}}\par\smallskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrl@{}}\toprule
+\SimHead{Method} & \SimHead{Donors} & \SimHead{Requested} & \SimHead{Valid} & \SimHead{Missing} & \SimHead{Reason}\\\midrule
+\multicolumn{6}{@{}l}{\SimHead{\textit{Gamma reference}}}\\
+JLN & 50 & 1,000 & 998 & 2 & Input identity unverified before fitting\\
+JLN & 200 & 1,000 & 992 & 8 & Input identity unverified before fitting\\
+\midrule
+\multicolumn{6}{@{}l}{\SimHead{\textit{Lognormal reference}}}\\
+JLN & 200 & 1,000 & 997 & 3 & Input identity unverified before fitting\\
+Corrected HL & 200 & 1,000 & 997 & 3 & Input identity unverified before fitting\\
+NEBULA-HL & 200 & 1,000 & 997 & 3 & No archived test record\\
+\midrule
+\multicolumn{6}{@{}l}{\SimHead{\textit{Hidden donor and cell variation, mean-preserving, added log variance \(\log(1.25)\) at each level}}}\\
+PGMM & 200 & 1,000 & 999 & 1 & Fit returned without a usable estimate\\
+\midrule
+\multicolumn{6}{@{}l}{\SimHead{\textit{Hidden donor and cell variation, uncentered, added log variance \(\log(2)\) at each level}}}\\
+PGMM & 50 & 1,000 & 999 & 1 & Coefficient estimate was nonfinite\\
+\midrule
+\multicolumn{6}{@{}l}{\SimHead{\textit{Hidden donor and cell variation, uncentered, added log variance 2 at each level}}}\\
+JLN & 50 & 1,000 & 999 & 1 & Input identity unverified before fitting\\
+edgeR & 50 & 1,000 & 992 & 8 & Archived input identity unverified\\
+\bottomrule\end{tabular*}\par\smallskip
+\begin{minipage}{\linewidth}\raggedright Counts are per coefficient and test. Where multiple tests used the same fit and had the same shortfall, the row gives the count for each test separately. An input was held before fitting when the saved data could not be matched to the intended replicate. The archived records do not establish whether the missing NEBULA-HL or edgeR tests ran. The single PGMM fit without a usable estimate at 200 donors has no more specific recorded cause.\end{minipage}\par\medskip
+\noindent\makebox[\linewidth][l]{\SimHead{\textit{B. JLN tests requested on the same datasets in Table~\ref{tab:sim-jln-tests}}}}\par\smallskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+\SimHead{Procedure} & \SimHead{Requested} & \SimHead{Valid} & \SimHead{Missing} & \SimHead{\shortstack[r]{Input held\\before fitting}} & \SimHead{\shortstack[r]{Fit returned,\\test unavailable}}\\\midrule
+\SimRobust{Donor-robust Wald} & 96,000 & 95,964 & 36 & 32 & 4\\
+Adjusted score & 96,000 & 95,917 & 83 & 32 & 51\\
+Adjusted ratio & 96,000 & 95,837 & 163 & 32 & 131\\
+\bottomrule\end{tabular*}\par\smallskip
+\begin{minipage}{\linewidth}\raggedright Each procedure tested two coefficients on 4,000 datasets in each of 12 settings. The last two columns partition the missing tests. Unverified inputs accounted for 32 coefficient tests per procedure. After fitting, competing solutions left 4 Wald tests, 51 score tests and 51 ratio tests without a qualified fit. A further 80 ratio tests had an effective curvature matrix that was not positive definite, so the reference distribution for that test could not be used. Note~S3.7 gives a donor-level example. Rejection percentages throughout use only tests with a valid \(p\)-value.\end{minipage}
+\par\medskip
+% Source files are availability.csv and selected_routes_by_call.csv under
+% data/integrated/tables. Each observation is a method call.
+\noindent\makebox[\linewidth][l]{\SimHead{\textit{C. Ordinary single-gene sc-RoPE fits across all allocated simulation settings}}}\par\smallskip
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+\SimHead{Method} & \SimHead{Planned} & \SimHead{\shortstack[r]{Held before\\fitting}} &
+\SimHead{Attempted} & \SimHead{\shortstack[r]{Used\\recovery}} &
+\SimHead{\shortstack[r]{No usable Wald\\test, $n$ (\%)}}\\\midrule
+JLN & 240,000 & 30 & 239,970 & 0 & 0 (0)\\
+Corrected HL & 19,015 & 3 & 19,012 & 0 & 0 (0)\\
+PGMM & 142,000 & 0 & 142,000 & 47 & 2 (0.0014)\\
+\bottomrule\end{tabular*}\par\smallskip
+\begin{minipage}{\linewidth}\raggedright Panel C covers the full single-gene simulation on the computing cluster. Percentages use attempted calls as the denominator. All attempted calls returned. Every JLN and corrected-HL call that ran supplied all requested Wald tests, as did the 47 PGMM calls that used a recovery refit. Two other PGMM calls returned without a usable Wald test.\end{minipage}
+\endgroup\end{table}

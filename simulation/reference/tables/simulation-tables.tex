@@ -1,0 +1,228 @@
+\begin{table}[p]
+\centering
+\caption{Estimation, interval coverage and detection under hidden donor and cell variation.}\label{tab:sim-jln-estimation}
+\begingroup\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{2.8pt}\renewcommand{\arraystretch}{1.09}
+% Table S2 uses data/estimation/data-s2a-estimation.csv.
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrrrrr@{}}
+\toprule
+\SimHead{Donors} & \SimHead{Fold} & \SimHead{Mean $\hat\beta$} & \SimHead{SD$(\hat\beta)$} & \multicolumn{2}{c}{\SimHead{Mean SE/SD}} & \multicolumn{2}{c}{\SimHead{95\% coverage (\%)}} & \multicolumn{2}{c}{\SimHead{Rejection (\%)}} \\
+\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+ & \SimHead{change} & & & \SimHead{Model} & \SimRobust{Robust} & \SimHead{Model} & \SimRobust{Robust} & \SimHead{Model} & \SimRobust{Robust} \\
+\midrule
+\addlinespace[5pt]\multicolumn{10}{l}{\color{SimNavy}\itshape Between-donor coefficient} \\[1pt]
+30 & 1.00 & 0.0055 & 0.5833 & 0.84 & 0.83 & 90.5 & 88.7 & 9.5 & 11.3 \\
+ & 1.20 & 0.1567 & 0.5827 & 0.85 & 0.82 & 89.3 & 88.4 & 11.7 & 12.7 \\
+ & 1.50 & 0.4088 & 0.5786 & 0.85 & 0.83 & 91.2 & 89.9 & 17.3 & 18.1 \\
+\addlinespace[2pt]
+50 & 1.00 & 0.0036 & 0.4300 & 0.89 & 0.91 & 92.3 & 92.8 & 7.7 & 7.2 \\
+ & 1.20 & 0.1698 & 0.4317 & 0.89 & 0.90 & 91.8 & 91.4 & 9.9 & 9.4 \\
+ & 1.50 & 0.4050 & 0.4355 & 0.88 & 0.89 & 91.2 & 90.3 & 22.9 & 23.1 \\
+\addlinespace[2pt]
+100 & 1.00 & 0.0001 & 0.3081 & 0.89 & 0.94 & 91.0 & 93.0 & 9.0 & 7.0 \\
+ & 1.20 & 0.1665 & 0.3074 & 0.89 & 0.95 & 91.8 & 93.4 & 12.7 & 10.6 \\
+ & 1.50 & 0.4098 & 0.3122 & 0.88 & 0.93 & 91.7 & 93.0 & 34.8 & 31.6 \\
+\addlinespace[2pt]
+200 & 1.00 & -0.0058 & 0.2160 & 0.90 & 0.98 & 91.3 & 94.8 & 8.7 & 5.2 \\
+ & 1.20 & 0.1807 & 0.2199 & 0.88 & 0.96 & 91.3 & 93.6 & 17.8 & 15.1 \\
+ & 1.50 & 0.4074 & 0.2168 & 0.89 & 0.98 & 91.7 & 94.1 & 53.8 & 48.6 \\
+\addlinespace[5pt]\multicolumn{10}{l}{\color{SimNavy}\itshape Within-donor cell coefficient} \\[1pt]
+30 & 1.00 & 0.0001 & 0.0156 & 0.97 & 0.99 & 93.6 & 93.4 & 6.4 & 6.6 \\
+ & 1.02 & 0.0194 & 0.0165 & 0.92 & 0.94 & 93.2 & 92.1 & 26.6 & 26.7 \\
+ & 1.05 & 0.0488 & 0.0157 & 0.97 & 0.98 & 94.6 & 94.4 & 88.1 & 86.7 \\
+\addlinespace[2pt]
+50 & 1.00 & -0.0003 & 0.0127 & 0.93 & 0.96 & 93.1 & 92.9 & 6.9 & 7.1 \\
+ & 1.02 & 0.0195 & 0.0124 & 0.96 & 0.99 & 93.4 & 93.7 & 39.1 & 36.1 \\
+ & 1.05 & 0.0489 & 0.0121 & 0.97 & 1.00 & 94.1 & 94.1 & 98.7 & 98.0 \\
+\addlinespace[2pt]
+100 & 1.00 & 0.0001 & 0.0086 & 0.97 & 1.01 & 94.1 & 94.3 & 5.9 & 5.7 \\
+ & 1.02 & 0.0200 & 0.0087 & 0.96 & 1.00 & 94.2 & 94.0 & 65.6 & 63.5 \\
+ & 1.05 & 0.0488 & 0.0086 & 0.97 & 1.01 & 94.5 & 95.1 & 100.0 & 100.0 \\
+\addlinespace[2pt]
+200 & 1.00 & -0.0001 & 0.0063 & 0.93 & 0.97 & 92.9 & 95.0 & 7.1 & 5.0 \\
+ & 1.02 & 0.0199 & 0.0060 & 0.97 & 1.02 & 95.1 & 95.3 & 91.5 & 89.3 \\
+ & 1.05 & 0.0495 & 0.0063 & 0.94 & 0.98 & 92.1 & 92.9 & 100.0 & 100.0 \\
+
+\bottomrule
+\end{tabular*}
+\par\smallskip\begin{minipage}{\linewidth}\raggedright\fontsize{9}{11}\selectfont Each setting used 1,000 datasets with about 400 cells per donor. Independent mean-one lognormal random effects with log variance $\log(1.25)$ at both levels were added to the gamma baseline ($\nu=1$, $1/\gamma=1$). The generating coefficient equals the log fold change. Model-based and donor-robust Wald tests use the same joint large-number (JLN) estimate. SD is its empirical standard deviation and SE is the reported standard error. Coverage is the percentage of 95\% intervals containing the generating coefficient. Rejection uses $p<0.05$, with fold change~1 as the matched null. The Monte Carlo SE of $100p$ is $100\sqrt{p(1-p)/1{,}000}$, about 0.69 percentage points at 5\% or 95\%.\end{minipage}
+\endgroup
+\end{table}
+
+% Percentages and intervals are rounded from unrounded source values.
+\begin{table}[p]
+\centering
+\caption{Donor-level null rejection and detection with JLN and PGMM.}\label{tab:sim-donor-jln-pgmm}
+\begingroup\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rlrrrr@{}}
+\toprule
+\multicolumn{3}{c}{} & \multicolumn{3}{c}{\SimHead{Rejection, \% [95\% Monte Carlo interval]}}\\
+\cmidrule(l){4-6}
+\SimHead{Donors} & \SimHead{Cells/donor} & \SimHead{\shortstack[r]{Fold\\change}} &
+\SimRobust{\shortstack[r]{Donor-robust\\JLN}} & \SimRobust{\shortstack[r]{Donor-robust\\PGMM}} &
+\SimHead{\shortstack[r]{Model-based\\PGMM}}\\
+\midrule
+\multicolumn{6}{@{}l}{\SimHead{\textit{A. Moderate hidden donor and cell variation}}}\\[4pt]
+30 & $\sim$400 & 1.0 & \shortstack[r]{11.3 \,[9.5--13.4]\\[-1pt]113/1,000} & \shortstack[r]{11.3 \,[9.5--13.4]\\[-1pt]113/1,000} & \shortstack[r]{9.5 \,[7.8--11.5]\\[-1pt]95/1,000}\\[3pt]
+50 & $\sim$400 & 1.0 & \shortstack[r]{7.2 \,[5.8--9.0]\\[-1pt]72/1,000} & \shortstack[r]{7.2 \,[5.8--9.0]\\[-1pt]72/1,000} & \shortstack[r]{7.7 \,[6.2--9.5]\\[-1pt]77/1,000}\\[3pt]
+100 & $\sim$400 & 1.0 & \shortstack[r]{7.0 \,[5.6--8.8]\\[-1pt]70/1,000} & \shortstack[r]{7.0 \,[5.6--8.8]\\[-1pt]70/1,000} & \shortstack[r]{9.0 \,[7.4--10.9]\\[-1pt]90/1,000}\\[3pt]
+200 & $\sim$400 & 1.0 & \shortstack[r]{5.2 \,[4.0--6.8]\\[-1pt]52/1,000} & \shortstack[r]{5.2 \,[4.0--6.8]\\[-1pt]52/999} & \shortstack[r]{8.6 \,[7.0--10.5]\\[-1pt]86/999}\\[3pt]
+\midrule\multicolumn{6}{@{}l}{\SimHead{\textit{B. Equal or unequal cell counts across donors}}}\\[4pt]
+100 & 400 & 1.0 & \shortstack[r]{6.3 \,[5.6--7.1]\\[-1pt]251/4,000} & \shortstack[r]{6.3 \,[5.6--7.1]\\[-1pt]251/4,000} & \shortstack[r]{5.5 \,[4.8--6.3]\\[-1pt]220/4,000}\\[3pt]
+100 & Unequal & 1.0 & \shortstack[r]{5.7 \,[5.0--6.5]\\[-1pt]229/4,000} & \shortstack[r]{5.8 \,[5.1--6.5]\\[-1pt]230/4,000} & \shortstack[r]{5.3 \,[4.6--6.0]\\[-1pt]212/4,000}\\[3pt]
+100 & Unequal & 1.2 & \shortstack[r]{17.5 \,[15.7--19.5]\\[-1pt]263/1,500} & \shortstack[r]{17.3 \,[15.5--19.3]\\[-1pt]260/1,500} & \shortstack[r]{16.7 \,[14.9--18.6]\\[-1pt]250/1,500}\\[3pt]
+100 & Unequal & 1.5 & \shortstack[r]{54.7 \,[52.2--57.2]\\[-1pt]821/1,500} & \shortstack[r]{54.8 \,[52.3--57.3]\\[-1pt]822/1,500} & \shortstack[r]{54.2 \,[51.7--56.7]\\[-1pt]813/1,500}\\[3pt]
+\bottomrule
+\end{tabular*}
+\par\smallskip\begin{minipage}{\linewidth}\raggedright\fontsize{9}{11}\selectfont
+Entries give the percentage of valid donor-level Wald tests with \(p<0.05\),
+the pointwise 95\% Wilson Monte Carlo interval in brackets, and the number
+rejected over the number valid. A fold change of 1 gives null rejection.
+Larger fold changes give detection of a nonzero donor effect.
+\end{minipage}
+\par\smallskip\begin{minipage}{\linewidth}\raggedright\fontsize{9}{11}\selectfont
+Panel A uses the mean-preserving design in Figure~\ref{main:fig:sim-latent}A, with
+1,000 datasets per donor count. At 200 donors, PGMM returned 999 valid tests.
+Panel B uses the designs in Supplementary Note~S3.3, with 40,000 cells per dataset.
+In the unequal allocation, donors contribute 40, 160, 400 or 1,000 cells, with both
+donor groups equally represented at each size. Each null uses 4,000 datasets and each
+alternative uses 1,500. The two PGMM tests use the same fitted donor coefficient.
+\end{minipage}
+\endgroup
+\end{table}
+
+
+
+\begin{table}[p]
+\centering
+\caption{Donor-robust JLN and DEVIL tests on matched datasets.}\label{tab:sim-devil}
+\begingroup\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{2.8pt}\renewcommand{\arraystretch}{1.09}
+% Table S4 uses data/estimation/data-s2c-devil.csv.
+\par\smallskip\noindent\makebox[\linewidth][l]{\color{SimNavy}\textit{A. Hidden donor and cell variation}}\par\nobreak
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+\SimHead{Donors} & \SimHead{Target} & \SimHead{Fold} & \SimHead{Paired} & \multicolumn{2}{c}{\SimHead{Rejections, count (\%)}} & \SimHead{JLN/DEVIL SD ratio} \\
+\cmidrule(lr){5-6}
+ & & \SimHead{change} & \SimHead{tests} & \SimRobust{JLN} & \SimHead{DEVIL} & \SimHead{[95\% MC interval]} \\
+\midrule
+30 & Donor & 1.00 & 1,000 & 113 (11.3\%) & 107 (10.7\%) & 0.999 [0.997, 1.002] \\
+30 & Donor & 1.50 & 1,000 & 181 (18.1\%) & 177 (17.7\%) & 1.000 [0.998, 1.003] \\
+30 & Cell & 1.00 & 1,000 & 66 (6.6\%) & 49 (4.9\%) & 0.662 [0.630, 0.695] \\
+30 & Cell & 1.02 & 1,000 & 267 (26.7\%) & 132 (13.2\%) & 0.701 [0.668, 0.736] \\
+200 & Donor & 1.00 & 1,000 & 52 (5.2\%) & 54 (5.4\%) & 0.996 [0.993, 0.999] \\
+200 & Donor & 1.50 & 1,000 & 486 (48.6\%) & 479 (47.9\%) & 0.998 [0.995, 1.001] \\
+200 & Cell & 1.00 & 1,000 & 50 (5.0\%) & 32 (3.2\%) & 0.623 [0.594, 0.653] \\
+200 & Cell & 1.02 & 1,000 & 893 (89.3\%) & 532 (53.2\%) & 0.608 [0.578, 0.641] \\
+
+\bottomrule
+\end{tabular*}
+\par\smallskip\noindent\makebox[\linewidth][l]{\color{SimNavy}\textit{B. Between-donor effect with balanced or unequal cell counts}}\par\nobreak
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+\SimHead{Cell counts} & \SimHead{Donors} & \SimHead{Fold} & \SimHead{Paired} & \multicolumn{2}{c}{\SimHead{Rejections, count (\%)}} & \SimHead{JLN/DEVIL SD ratio} \\
+\cmidrule(lr){5-6}
+ & & \SimHead{change} & \SimHead{tests} & \SimRobust{JLN} & \SimHead{DEVIL} & \SimHead{[95\% MC interval]} \\
+\midrule
+Balanced counts & 100 & 1.00 & 4,000 & 251 (6.3\%) & 242 (6.0\%) & 1.004 [1.004, 1.004] \\
+Unequal counts & 100 & 1.00 & 4,000 & 229 (5.7\%) & 312 (7.8\%) & 0.753 [0.738, 0.769] \\
+Unequal counts & 100 & 1.50 & 1,500 & 821 (54.7\%) & 560 (37.3\%) & 0.747 [0.722, 0.772] \\
+Low donor variation & 100 & 1.00 & 4,000 & 226 (5.7\%) & 199 (5.0\%) & 1.030 [1.029, 1.030] \\
+
+\bottomrule
+\end{tabular*}
+\par\smallskip\begin{minipage}{\linewidth}\raggedright\fontsize{9}{11}\selectfont JLN uses the donor-robust Wald test. DEVIL fits a marginal negative binomial regression with donor-clustered uncertainty. The archived implementation returns the larger of the clustered and unclustered $p$-values. Each matched dataset returned two valid tests of the same contrast, with rejection at $p<0.05$. Fold change~1 gives the matched null. Ratios divide the empirical JLN coefficient standard deviation (SD) by the DEVIL SD. Values below one favor JLN precision. Brackets give paired 95\% Monte Carlo (MC) intervals.\end{minipage}
+\par\smallskip\begin{minipage}{\linewidth}\raggedright\fontsize{9}{11}\selectfont Panel~A uses the moderate hidden-variation design of Table~\ref{tab:sim-jln-estimation}. At 200 donors, the cell-null SDs were 0.00632 (JLN) and 0.01014 (DEVIL). Their null rejection rates had 95\% Wilson intervals of 3.8--6.5\% and 2.3--4.5\%, respectively. Greater coefficient variability and lower null rejection accompanied lower DEVIL detection of the 1.02-fold cell effect. Donor-null rejection for both tests was near 5\% at 200 donors and exceeded 10\% at 30 donors.\end{minipage}
+\par\smallskip\begin{minipage}{\linewidth}\raggedright\fontsize{9}{11}\selectfont Panel~B uses 100 donors and 40,000 cells. Balanced counts give 400 cells per donor, including the low-donor-variation control. With unequal counts, groups are balanced within strata of 40, 160, 400 or 1,000 cells per donor. JLN had 24.7\% smaller SD in the unequal-count null (95\% MC interval 23.1--26.2\% smaller). Each null had 4,000 planned datasets and the alternative had 1,500.\end{minipage}
+\endgroup
+\end{table}
+
+
+\begin{table}[p]
+\centering
+\caption{Paired donor-test decisions in the gamma and lognormal reference designs.}\label{tab:sim-paired-decisions}
+\begingroup\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{2.8pt}\renewcommand{\arraystretch}{1.09}
+% Table S5 uses data/estimation/data-s2d-disagreement.csv.
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rlrrrrrrr@{}}
+\toprule
+\SimHead{Donors} & \SimHead{Comparator} & \SimHead{Pairs} & \SimHead{Both} & \SimRobust{JLN} & \SimHead{Comp.} & \SimHead{Neither} & \SimHead{$\Delta$} & \SimHead{MCSE} \\
+ & & & \SimHead{reject} & \SimHead{only} & \SimHead{only} & \SimHead{rejects} & \SimHead{(pp)} & \SimHead{(pp)} \\
+\midrule
+\multicolumn{9}{@{}l}{\color{SimNavy}\textit{Gamma donor random effects}}\\[2pt]
+30 & NEBULA-LN & 997 & 82 & 28 & 7 & 880 & +2.1 & 0.59 \\
+ & edgeR & 997 & 55 & 55 & 9 & 878 & +4.6 & 0.79 \\
+\addlinespace[3pt]
+50 & NEBULA-LN & 988 & 51 & 28 & 5 & 904 & +2.3 & 0.58 \\
+ & edgeR & 988 & 42 & 37 & 16 & 893 & +2.1 & 0.73 \\
+\addlinespace[3pt]
+100 & NEBULA-LN & 998 & 64 & 7 & 4 & 923 & +0.3 & 0.33 \\
+ & edgeR & 998 & 56 & 15 & 13 & 914 & +0.2 & 0.53 \\
+\addlinespace[3pt]
+200 & NEBULA-LN & 989 & 37 & 12 & 5 & 935 & +0.7 & 0.42 \\
+ & edgeR & 989 & 33 & 16 & 10 & 930 & +0.6 & 0.52 \\
+
+\midrule
+\multicolumn{9}{@{}l}{\color{SimNavy}\textit{Lognormal donor random effects}}\\[2pt]
+30 & NEBULA-LN & 991 & 100 & 6 & 44 & 841 & -3.8 & 0.70 \\
+ & edgeR & 991 & 77 & 29 & 43 & 842 & -1.4 & 0.86 \\
+\addlinespace[3pt]
+50 & NEBULA-LN & 978 & 81 & 1 & 59 & 837 & -5.9 & 0.77 \\
+ & edgeR & 978 & 72 & 10 & 66 & 830 & -5.7 & 0.87 \\
+\addlinespace[3pt]
+100 & NEBULA-LN & 967 & 66 & 0 & 77 & 824 & -8.0 & 0.87 \\
+ & edgeR & 967 & 62 & 4 & 77 & 824 & -7.5 & 0.90 \\
+\addlinespace[3pt]
+200 & NEBULA-LN & 955 & 63 & 0 & 74 & 818 & -7.7 & 0.87 \\
+ & edgeR & 955 & 61 & 2 & 84 & 808 & -8.6 & 0.93 \\
+
+\bottomrule
+\end{tabular*}
+\par\smallskip\begin{minipage}{\linewidth}\raggedright\fontsize{9}{11}\selectfont Each design had 1,000 planned datasets. Pairs share the same simulated gene, cells and donors and yielded valid results for both tests. The gamma donor random effect matches the mean and variance of $\exp(U)$ with $U\sim N(0,\nu)$, where $\nu=1$. The mean-one cell random effect has variance $1/\gamma=1$. JLN uses the donor-robust Wald test, NEBULA-LN the model-based Wald test and edgeR the donor-pseudobulk quasi-likelihood test. Rejection uses $p<0.05$.\end{minipage}
+\par\smallskip\begin{minipage}{\linewidth}\raggedright\fontsize{9}{11}\selectfont Within each row, $\Delta$ is the JLN rejection percentage minus its comparator's. Its Monte Carlo standard error (MCSE) is the standard deviation of the paired rejection-indicator differences divided by the square root of the number of pairs. Both measures are in percentage points (pp).\end{minipage}
+\endgroup
+\end{table}
+
+
+\begin{table}[p]
+\centering
+\caption{Type I error of the donor-robust Wald, adjusted score and Pace-adjusted ratio tests on JLN fits.}\label{tab:sim-jln-tests}
+\begingroup\fontsize{9}{11}\selectfont
+\setlength{\tabcolsep}{2.8pt}\renewcommand{\arraystretch}{1.09}
+% Table S6 uses data/accounting/Data-S3-optional-null-tests.csv.
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rcccccc@{}}
+\toprule
+&\multicolumn{3}{c}{\SimHead{Within-donor cell effect}}&\multicolumn{3}{c}{\SimHead{Between-donor effect}}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+\SimHead{Donors} & \SimRobust{Wald} & \SimHead{Score} & \SimHead{Ratio} & \SimRobust{Wald} & \SimHead{Score} & \SimHead{Ratio}\\
+\midrule
+\multicolumn{7}{@{}l}{\color{SimNavy}\textit{Gamma donor random effects}}\\[1pt]
+30 & \shortstack{7.2\\[-1pt]{\fontsize{8.5}{10}\selectfont 286/3,998}} & \shortstack{5.0\\[-1pt]{\fontsize{8.5}{10}\selectfont 201/3,993}} & \shortstack{5.0\\[-1pt]{\fontsize{8.5}{10}\selectfont 201/3,993}} & \shortstack{10.1\\[-1pt]{\fontsize{8.5}{10}\selectfont 403/3,998}} & \shortstack{11.8\\[-1pt]{\fontsize{8.5}{10}\selectfont 471/3,998}} & \shortstack{7.7\\[-1pt]{\fontsize{8.5}{10}\selectfont 306/3,997}}\\
+50 & \shortstack{6.5\\[-1pt]{\fontsize{8.5}{10}\selectfont 259/3,998}} & \shortstack{5.2\\[-1pt]{\fontsize{8.5}{10}\selectfont 209/3,994}} & \shortstack{5.2\\[-1pt]{\fontsize{8.5}{10}\selectfont 209/3,994}} & \shortstack{8.7\\[-1pt]{\fontsize{8.5}{10}\selectfont 346/3,998}} & \shortstack{10.8\\[-1pt]{\fontsize{8.5}{10}\selectfont 431/3,997}} & \shortstack{8.5\\[-1pt]{\fontsize{8.5}{10}\selectfont 341/3,997}}\\
+100 & \shortstack{6.1\\[-1pt]{\fontsize{8.5}{10}\selectfont 244/4,000}} & \shortstack{5.4\\[-1pt]{\fontsize{8.5}{10}\selectfont 214/3,996}} & \shortstack{5.3\\[-1pt]{\fontsize{8.5}{10}\selectfont 213/3,996}} & \shortstack{6.6\\[-1pt]{\fontsize{8.5}{10}\selectfont 263/4,000}} & \shortstack{7.7\\[-1pt]{\fontsize{8.5}{10}\selectfont 306/4,000}} & \shortstack{6.8\\[-1pt]{\fontsize{8.5}{10}\selectfont 271/4,000}}\\
+200 & \shortstack{5.0\\[-1pt]{\fontsize{8.5}{10}\selectfont 201/3,992}} & \shortstack{4.8\\[-1pt]{\fontsize{8.5}{10}\selectfont 190/3,992}} & \shortstack{4.8\\[-1pt]{\fontsize{8.5}{10}\selectfont 190/3,992}} & \shortstack{5.8\\[-1pt]{\fontsize{8.5}{10}\selectfont 231/3,992}} & \shortstack{6.3\\[-1pt]{\fontsize{8.5}{10}\selectfont 251/3,992}} & \shortstack{6.0\\[-1pt]{\fontsize{8.5}{10}\selectfont 239/3,992}}\\
+\midrule\multicolumn{7}{@{}l}{\color{SimNavy}\textit{Strong additional donor and cell variation}}\\[1pt]
+30 & \shortstack{6.8\\[-1pt]{\fontsize{8.5}{10}\selectfont 272/4,000}} & \shortstack{4.8\\[-1pt]{\fontsize{8.5}{10}\selectfont 194/4,000}} & \shortstack{4.8\\[-1pt]{\fontsize{8.5}{10}\selectfont 194/4,000}} & \shortstack{21.3\\[-1pt]{\fontsize{8.5}{10}\selectfont 852/4,000}} & \shortstack{32.2\\[-1pt]{\fontsize{8.5}{10}\selectfont 1,289/4,000}} & \shortstack{17.6\\[-1pt]{\fontsize{8.5}{10}\selectfont 695/3,939}}\\
+50 & \shortstack{6.2\\[-1pt]{\fontsize{8.5}{10}\selectfont 246/3,999}} & \shortstack{4.7\\[-1pt]{\fontsize{8.5}{10}\selectfont 186/3,999}} & \shortstack{4.7\\[-1pt]{\fontsize{8.5}{10}\selectfont 186/3,999}} & \shortstack{16.9\\[-1pt]{\fontsize{8.5}{10}\selectfont 674/3,999}} & \shortstack{26.7\\[-1pt]{\fontsize{8.5}{10}\selectfont 1,066/3,999}} & \shortstack{21.8\\[-1pt]{\fontsize{8.5}{10}\selectfont 868/3,982}}\\
+100 & \shortstack{5.2\\[-1pt]{\fontsize{8.5}{10}\selectfont 210/4,000}} & \shortstack{4.5\\[-1pt]{\fontsize{8.5}{10}\selectfont 181/4,000}} & \shortstack{4.5\\[-1pt]{\fontsize{8.5}{10}\selectfont 181/4,000}} & \shortstack{12.5\\[-1pt]{\fontsize{8.5}{10}\selectfont 499/4,000}} & \shortstack{21.8\\[-1pt]{\fontsize{8.5}{10}\selectfont 873/4,000}} & \shortstack{19.0\\[-1pt]{\fontsize{8.5}{10}\selectfont 759/4,000}}\\
+200 & \shortstack{5.5\\[-1pt]{\fontsize{8.5}{10}\selectfont 222/4,000}} & \shortstack{5.2\\[-1pt]{\fontsize{8.5}{10}\selectfont 206/4,000}} & \shortstack{5.2\\[-1pt]{\fontsize{8.5}{10}\selectfont 206/4,000}} & \shortstack{10.4\\[-1pt]{\fontsize{8.5}{10}\selectfont 415/4,000}} & \shortstack{16.4\\[-1pt]{\fontsize{8.5}{10}\selectfont 656/4,000}} & \shortstack{14.7\\[-1pt]{\fontsize{8.5}{10}\selectfont 586/3,999}}\\
+\midrule\multicolumn{7}{@{}l}{\color{SimNavy}\textit{Lognormal donor random effects}}\\[1pt]
+30 & \shortstack{6.2\\[-1pt]{\fontsize{8.5}{10}\selectfont 248/4,000}} & \shortstack{4.4\\[-1pt]{\fontsize{8.5}{10}\selectfont 176/3,989}} & \shortstack{4.4\\[-1pt]{\fontsize{8.5}{10}\selectfont 176/3,989}} & \shortstack{10.8\\[-1pt]{\fontsize{8.5}{10}\selectfont 434/4,000}} & \shortstack{17.0\\[-1pt]{\fontsize{8.5}{10}\selectfont 679/3,999}} & \shortstack{12.2\\[-1pt]{\fontsize{8.5}{10}\selectfont 489/3,999}}\\
+50 & \shortstack{6.4\\[-1pt]{\fontsize{8.5}{10}\selectfont 256/3,999}} & \shortstack{5.4\\[-1pt]{\fontsize{8.5}{10}\selectfont 217/3,996}} & \shortstack{5.4\\[-1pt]{\fontsize{8.5}{10}\selectfont 217/3,996}} & \shortstack{8.8\\[-1pt]{\fontsize{8.5}{10}\selectfont 350/3,999}} & \shortstack{14.0\\[-1pt]{\fontsize{8.5}{10}\selectfont 560/3,999}} & \shortstack{11.5\\[-1pt]{\fontsize{8.5}{10}\selectfont 460/3,999}}\\
+100 & \shortstack{5.2\\[-1pt]{\fontsize{8.5}{10}\selectfont 206/3,999}} & \shortstack{4.7\\[-1pt]{\fontsize{8.5}{10}\selectfont 186/3,995}} & \shortstack{4.7\\[-1pt]{\fontsize{8.5}{10}\selectfont 186/3,995}} & \shortstack{7.6\\[-1pt]{\fontsize{8.5}{10}\selectfont 302/3,999}} & \shortstack{11.1\\[-1pt]{\fontsize{8.5}{10}\selectfont 443/3,999}} & \shortstack{10.2\\[-1pt]{\fontsize{8.5}{10}\selectfont 406/3,999}}\\
+200 & \shortstack{5.3\\[-1pt]{\fontsize{8.5}{10}\selectfont 211/3,997}} & \shortstack{5.1\\[-1pt]{\fontsize{8.5}{10}\selectfont 205/3,984}} & \shortstack{5.1\\[-1pt]{\fontsize{8.5}{10}\selectfont 205/3,984}} & \shortstack{6.5\\[-1pt]{\fontsize{8.5}{10}\selectfont 258/3,997}} & \shortstack{8.8\\[-1pt]{\fontsize{8.5}{10}\selectfont 350/3,996}} & \shortstack{8.1\\[-1pt]{\fontsize{8.5}{10}\selectfont 323/3,996}}\\
+
+\bottomrule
+\end{tabular*}
+\par\smallskip\begin{minipage}{\linewidth}\raggedright\fontsize{9}{11}\selectfont Entries give rejection percentages at $p<0.05$ and, beneath them, rejections/valid requested tests. Each setting had 4,000 planned datasets, approximately 400 cells per donor, $\nu=1$ and $1/\gamma=1$. The strong latent design adds independent uncentered Gaussian effects with variance~2 at both levels of the log rate. Donors are the independent covariance clusters. All tests use the diagnostic-augmented joint large-number (JLN) fit. Wald uses donor-robust covariance, Score is the adjusted score test, and Ratio is the Pace-adjusted working-criterion ratio test of one non-intercept coefficient.\end{minipage}
+\par\smallskip\begin{minipage}{\linewidth}\raggedright\fontsize{9}{11}\selectfont With 4,000 valid tests, the Monte Carlo standard error at 5\% rejection is 0.34 percentage points. At 30 donors under strong latent variation, all three donor tests exceeded 5\%. Among the 3,939 common valid datasets, Wald, Score and Ratio rejected 791, 1,228 and 695 times, respectively.\end{minipage}
+\endgroup
+\end{table}
+
+
+\clearpage\input{tables/table-hidden-variation.tex}
+
+\input{tables/table-availability.tex}
+
+\input{tables/table-s9-benchmark.tex}

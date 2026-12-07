@@ -1,0 +1,18 @@
+{
+  "collection_url": "https://cellxgene.cziscience.com/collections/6f6d381a-7701-4781-935c-db10d30de293",
+  "publication_doi": "10.1038/s41591-023-02327-2",
+  "snapshot_url": "https://datasets.cellxgene.cziscience.com/cd9ac225-682a-4f39-b0de-29caeb532bec.h5ad",
+  "filename": "cd9ac225-682a-4f39-b0de-29caeb532bec.h5ad",
+  "size_bytes": 21851795817,
+  "sha256": "868539295071fc3128ee99b271cf5e8f9cb861370005d2dcd0aec6a663331351",
+  "sha256_authority": "Complete original local snapshot and independent full public HTTPS download, both SHA-256 verified",
+  "public_HEAD_last_modified": "Fri, 08 Nov 2024 22:12:18 GMT",
+  "public_HEAD_etag": "a244dd2c4a9d223d373bed854f7faf7b-2605",
+  "verified_date": "2026-11-09",
+  "raw_count_location": "/raw/X",
+  "expected_raw_cells": 2282447,
+  "expected_raw_genes": 56239,
+  "data_terms_url": "https://cellxgene.cziscience.com/tos",
+  "publication_policy_url": "https://cellxgene.cziscience.com/docs/032__Contribute%20and%20Publish%20Data",
+  "full_public_download_verified_utc": "2026-11-10T00:14:17.979644+00:00"
+}

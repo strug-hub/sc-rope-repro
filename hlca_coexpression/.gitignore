@@ -1,27 +1,16 @@
-# R
-.Rhistory
-.RData
-.Ruserdata
-
-# Python
+/.venv/
+/data/
+/work/
+/work-all/
+/outputs/
+/software/
+/config/paths*.json
+!/config/paths.example.json
 __pycache__/
 *.pyc
-.ipynb_checkpoints/
-.venv/
-
-# OS/editor
 .DS_Store
-.vscode/
-
-# Local machine config
-config/paths.yml
-
-# Large/generated outputs
-out/results_list_*.rds
-out/logs/*.log
-out/co-ex/*
-!out/co-ex/A_S2/
-!out/co-ex/A_S2/**
-
-# Optional local data dirs
-data/
+.Rhistory
+.RData
+.Renviron
+.env
+*.h5ad

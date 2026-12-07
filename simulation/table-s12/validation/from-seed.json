@@ -1,0 +1,13 @@
+{
+  "input_hashes": 500,
+  "numeric_comparisons": 5000,
+  "maximum_absolute_difference": {
+    "beta": 0,
+    "model_se": 0,
+    "robust_se": 0,
+    "model_p_value": 0,
+    "p_value": 0
+  },
+  "printed_body_cells": 18,
+  "status": "PASS"
+}

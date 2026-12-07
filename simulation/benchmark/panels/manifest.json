@@ -1,0 +1,65 @@
+{
+  "P1": {
+    "parent_seed": 2026092219,
+    "source": {
+      "payload": "e2e19605dd79ccc99f15b210b8729c260e6b4907f84e589893aa3f5f67d9f09c",
+      "receipt": "63197590c1bb7c2d0aae062513035803105a257394c53fccffcb39e9a853ca1d",
+      "generator": "84e766e4397c23ca32e606287169775de30f1ca2773cc837da187b3b1aca582f",
+      "pgmm_config": "c464aad20c76f6a97a925735e381aa945a787dc4b3e8309c875a8a3d33d9a9f3"
+    },
+    "projection_sha256": "ce74620936981fedf9f136187163df536878af141f3a3c8d56e2b6a3814a5421",
+    "pgmm_projection_sha256": "3e5460c15818883c54c8ce290b746c6e2afe9b6692df4eab0bd3e5cc640fc982",
+    "workloads": {
+      "reference": "5417fcef1599915346db6f364d2ab033dbe286d08a1fee75f9a521b8750fd042",
+      "reference-edger": "f2bc8eca33df882370b60a49f46382611bf81452d5cd196c71897756255e5d50",
+      "donors30": "ccba3586b7676895ce525363aee788bb0fe897f91948ec39ea03496e5e5f8896",
+      "donors30-edger": "ddd52692e1acba1c143a627fb08a01444c61fbe0a0a334653b3c1675ba7c7d5f",
+      "cells40": "71a1b8678dc0ea8014b630e80b60ab4613bc5020fae37f0471f2cebcfd90cca2",
+      "cells40-edger": "08188d8ea643e7d85cf8c6db1178631a5504d9d6e78857c7c532c33f19498703",
+      "genes20": "85fc45728fd93666050c977c14fdd7af7de1a03e059419c51be64d53a175c265"
+    },
+    "method_rng_sha256": "2cc82cdcbbd86ef3f45891582211ee3da8777367d3a3575babbfeb63058f7d97"
+  },
+  "P2": {
+    "parent_seed": 2026092220,
+    "source": {
+      "payload": "7ed734ac0ade1b6cee40c8aa0618449789a46eb12825424622edfa0d4ea3704c",
+      "receipt": "d2ef4d21fa623f3b3c5e8b23605ee8292195f0b5535751c586f27ece9c09ffaa",
+      "generator": "84e766e4397c23ca32e606287169775de30f1ca2773cc837da187b3b1aca582f",
+      "pgmm_config": "7342c3753580066cffbcc9456af8c3b868fb7d45e9b4b66ad1342736c8344b74"
+    },
+    "projection_sha256": "96f95a5e41c1bc6c8b361934bde40bcfa365eb4d1e35bd651070fade14d0b538",
+    "pgmm_projection_sha256": "8d0f598ded1a54079992e85e646d6f6093e877ab2fe72e76ae2901db2f48fafb",
+    "workloads": {
+      "reference": "42be31f905332176f7306235226fd3446a70c176f041ef013f8c406ff75c89b2",
+      "reference-edger": "937cd77459d74c53a08bb1365a2688419bc59a178617ec026d53984d499c4ff1",
+      "donors30": "2ef0187d0d6d3dcf29d0da2b60251dc081df6ed1003e82fcd1cd60ac496b74c7",
+      "donors30-edger": "dba60d3c84b185e06247cf7185e2f1b646167a39757e79cfb9e12b78785070fd",
+      "cells40": "eb4bd1ab9630471488134cceac06c8bf66466db9374622c5f9c67ed6991a19eb",
+      "cells40-edger": "42976c3d5d8b96fbb837504f91594d32f252271cc9a9ff1860d74f732247f5da",
+      "genes20": "fc95a929b98d6bbe8212478982a470e16f942ba2d12fa32c95910464741ea65a"
+    },
+    "method_rng_sha256": "290d6a30c37e7045286f0cdc77bc8962200d33a6f9ede4c56e2760d3d0e45d6a"
+  },
+  "P3": {
+    "parent_seed": 2026092221,
+    "source": {
+      "payload": "041a2e80cc7b98afe3219380d3c188b4942ccbc709e9a7f1984b888c2a1add67",
+      "receipt": "c853dd0dcbb4d4168b2569cc15fea0a7404878878876be3eb82dc7c18474f353",
+      "generator": "84e766e4397c23ca32e606287169775de30f1ca2773cc837da187b3b1aca582f",
+      "pgmm_config": "0c5ea06f1f693bbbe8db78345c43c6b1f5316028e805f5c946d7926f3dd619fd"
+    },
+    "projection_sha256": "5878c7c872986d6bafb0b6e674a383d08c9e62b9b929260dc24a26b19324b775",
+    "pgmm_projection_sha256": "8afd084741a3410b3e54db2e031d912fb365ba742dd23a431d5ed3efc595dde7",
+    "workloads": {
+      "reference": "695900ed47aceb9f7053eb501894b05592183dece993f7aad4f43d7ddbfc1627",
+      "reference-edger": "951396d0a5809a7da5e378dc2e26f7529f6301297622879fa121eabf009ed5f8",
+      "donors30": "0e477ff581be7860e4c7897b5674e1ea3ec590ea97b4f0f8cb939eefd5a71c0c",
+      "donors30-edger": "69010824f6539b48c27b0ea2b9ac31e0e4c0c60a2172ea072853b9688842941c",
+      "cells40": "656309523fa3e8925995a3f82576752da4c41b0ec9692af045deaa57d00c6358",
+      "cells40-edger": "a7aef2e618d3d6a6e1005258a7dea0bb7def029d0380979604bc1deb7c922af7",
+      "genes20": "471b09082a928a8fb5cbfac60f3305ece3f2ddd5742822c2163065e579fd2ea5"
+    },
+    "method_rng_sha256": "36899f9f68395688f0473cc35fbe7ebd741062b68136fe02778bcce76b4b64e1"
+  }
+}

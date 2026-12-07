@@ -1,0 +1,31 @@
+\begin{table}[p]
+\centering
+\caption{CFTR co-expression in alveolar type 2 cells.}\label{tab:hlca-at2}
+\begingroup
+\fontsize{9.5}{12}\selectfont
+\setlength{\tabcolsep}{2.7pt}
+\renewcommand{\arraystretch}{1.14}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccr@{}}
+\toprule
+& \multicolumn{2}{c}{Within-donor slope [donor-robust 95\% CI]} & All pairs \\
+\cmidrule(lr){2-3}\cmidrule(l){4-4}
+Analysis & \textit{SLC26A9} & \textit{SLC6A14} & $q<0.05$ / tested \\
+\midrule
+\multicolumn{4}{@{}l}{\textit{Full cohort}} \\[1pt]
+@@ROW0@@
+@@ROW1@@
+@@ROW2@@
+@@ROW3@@
+@@ROW4@@
+\addlinespace[4pt]
+\multicolumn{4}{@{}l}{\textit{Donors with known smoking status}} \\[1pt]
+@@ROW5@@
+@@ROW6@@
+\bottomrule
+\end{tabular*}
+\par\smallskip
+\begin{minipage}{\linewidth}\raggedright\fontsize{9}{11}\selectfont
+CFTR expression (UMIs per 1,000 total UMIs) was centered within donor after any transformation. All available tests for these two genes had BH $q<0.05$ across the 49 pairs except for PC-adjusted \textit{SLC26A9} ($^{a}q=@@AT2Q@@$).
+\end{minipage}
+\endgroup
+\end{table}

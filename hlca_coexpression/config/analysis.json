@@ -1,0 +1,79 @@
+{
+  "columns": {
+    "donor_id": "donor_id",
+    "cell_type": "cell_type",
+    "sex": "sex",
+    "anatomical_region_score": "anatomical_region_ccf_score",
+    "dataset": "dataset",
+    "detected_genes": "detected",
+    "mitochondrial_percent": "subsets_Mito_percent",
+    "fine_state": "ann_finest_level",
+    "feature_name": "feature_name",
+    "canonical_cell_id": "colnames"
+  },
+  "transformations": {
+    "target_gene": "CFTR",
+    "scale_factor": 1000,
+    "reference_predictor": "donor-centered 1000 * CFTR raw count / Matrix::colSums of the complete 27,614-row raw-count analysis matrix, within cell type",
+    "log_predictor": "donor-centered natural log(1 + 1000 * CFTR raw count / Matrix::colSums of the complete 27,614-row raw-count analysis matrix), within cell type",
+    "quality_detected": "log1p(detected genes), donor-centered within cell type, then divided by the cell-type-wide SD after centering",
+    "quality_mito": "mitochondrial percentage in original 0-100 percent units, donor-centered within cell type, then divided by the cell-type-wide SD after centering",
+    "total_umi_role": "Matrix::colSums of the complete 27,614-row raw-count analysis matrix, computed before response-gene subsetting, used only as the positive scRoPE offset",
+    "retain_cftr_zero_cells": true,
+    "rerun_expression_screen": false
+  },
+  "factor_coding": {
+    "sex_source_factor_levels": ["female", "male", "unknown"],
+    "sex_levels": ["female", "male"],
+    "sex_reference": "female",
+    "sex_unused_level_rule": "record the stored unknown level in the protocol manifest, then drop it because it is unobserved in the retained analysis cells; retain female as reference and sexmale as the historical contrast",
+    "added_factor_level_rule": "C-locale radix sort of unique observed levels within each cell type",
+    "sparse_support_min_donors": 3,
+    "fine_state_min_supported_levels": 2,
+    "remove_or_pool_sparse_levels": false
+  },
+  "design_gates": {
+    "require_complete_design": true,
+    "require_full_column_rank": true,
+    "max_condition_number": "1.0e8"
+  },
+  "specifications": [
+    {
+      "id": "R0_reference",
+      "role": "primary reference",
+      "predictor": "linear_cftr_rate",
+      "added_covariates": []
+    },
+    {
+      "id": "R1_dataset",
+      "role": "supplementary sensitivity",
+      "predictor": "linear_cftr_rate",
+      "added_covariates": "dataset"
+    },
+    {
+      "id": "R2_quality",
+      "role": "supplementary sensitivity",
+      "predictor": "linear_cftr_rate",
+      "added_covariates": ["detected_gene_quality", "mitochondrial_percent_quality"]
+    },
+    {
+      "id": "R4_log_cftr",
+      "role": "supplementary sensitivity",
+      "predictor": "log1p_cftr_rate",
+      "added_covariates": []
+    }
+  ],
+  "state": {
+    "max_components": 3,
+    "max_features": 2000,
+    "normalization_scale": 10000,
+    "seed": 20261026,
+    "relative_singular_value_threshold": 1e-08,
+    "exclude_symbols": ["CFTR", "ANO1", "APIP", "ATP12A", "EHF", "MUC5AC", "MUC5B", "SLC26A4", "SLC26A9", "SLC6A14", "SLC9A3", "NHERF1", "NHERF2", "EZR", "SLC9A3R1", "SLC9A3R2"]
+  },
+  "smoking": {
+    "levels": ["never", "former", "active"],
+    "unknown": "exclude_whole_donor",
+    "minimum_donors_per_level": 3
+  }
+}

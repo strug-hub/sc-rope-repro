@@ -1,0 +1,37 @@
+\begin{table}[p]\centering
+\caption{Test availability and changes in CFTR associations across seven HLCA analyses.}\label{tab:hlca-supp-sensitivity}
+\begingroup\fontsize{9}{10.8}\selectfont\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}\toprule
+\addlinespace[3pt]\multicolumn{7}{@{}l}{\textcolor{HLCAnavy}{\textbf{A. Test availability and BH decisions}}} \\
+ & \multicolumn{3}{c}{Test availability} & \multicolumn{2}{c}{Donor-robust} & Model-based \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(l){7-7}
+Analysis & Native & Recovered & Unavailable & $q<0.05$ & $q\geq0.05$ & $q<0.05$ \\
+\midrule
+Primary & 38 & 11 & 0 & 18 & 31 & 21 \\
+Dataset indicators & 15 & 11 & 23 & 9 & 17 & 10 \\
+Cell quality & 38 & 11 & 0 & 19 & 30 & 17 \\
+Log-transformed CFTR & 38 & 11 & 0 & 19 & 30 & 22 \\
+Expression PCs & 36 & 13 & 0 & 6 & 43 & 9 \\
+\addlinespace[3pt]
+Smoking-known reference & 36 & 13 & 0 & 19 & 30 & 20 \\
+Smoking indicators & 37 & 12 & 0 & 19 & 30 & 20 \\
+\bottomrule\end{tabular*}\endgroup
+\par\vspace{12pt}
+\begingroup\fontsize{9}{10.8}\selectfont\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.08}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}\toprule
+\addlinespace[3pt]\multicolumn{6}{@{}l}{\textcolor{HLCAnavy}{\textbf{B. Changes in donor-robust findings across sensitivity analyses}}} \\
+ & \multicolumn{4}{c}{Reference findings} & Additional \\
+\cmidrule(lr){2-5}
+Comparison & Total & Still significant & $q\geq0.05$ & Unavailable & findings \\
+\midrule
+Dataset indicators & 18 & 9 & 0 & 9 & 0 \\
+Cell quality & 18 & 18 & 0 & 0 & 1 \\
+Log-transformed CFTR & 18 & 18 & 0 & 0 & 1 \\
+Expression PCs & 18 & 5 & 13 & 0 & 1 \\
+\addlinespace[3pt]
+Smoking-known reference & 18 & 17 & 1 & 0 & 2 \\
+Smoking indicators & 19 & 19 & 0 & 0 & 0 \\
+\bottomrule\end{tabular*}\endgroup
+\HLnote{Each analysis retains 49 pairs for BH adjustment. Unavailable tests enter adjustment with an internal value of one and have no reported $p$- or $q$-value. Native and recovered columns count available tests before recovery and those added by recovery, respectively. Of the 11 datasets with AT2 cells, two contributed one cell each and a third contributed seven. Neither \textit{SLC26A9} nor \textit{SLC6A14} was detected in any of those nine cells.}
+\HLnote{In B, the reference is the primary analysis (18 findings), except for smoking indicators, which use the smoking-known reference (19). Additional findings are pairs newly below $q<0.05$. The expression-PC analysis conditions on three expression principal components. The accompanying HLCA workbook gives the pair-level results, fit routes and expression screen.}
+\end{table}\clearpage

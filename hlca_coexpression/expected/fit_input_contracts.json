@@ -1,0 +1,758 @@
+[
+  {
+    "block_id": "B01_r0_reference_respiratory_basal_cell",
+    "input_sha256": "68583d6b8c7f3c7d23a9c5a4d2426168aae0b069a6f5013f01771d386f522f57",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:00:44 UTC"
+  },
+  {
+    "block_id": "B07_r1_dataset_respiratory_basal_cell",
+    "input_sha256": "9193966829a1a90921a0126c1e9b693f7b9fd1a3cba18f8ecb72beae511cdfcb",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:01:06 UTC"
+  },
+  {
+    "block_id": "B13_r2_quality_respiratory_basal_cell",
+    "input_sha256": "d72366a776490b01b43259c34e61389ce0589bdf3843fc4e25624d547e1cc24e",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:02:23 UTC"
+  },
+  {
+    "block_id": "B25_r4_log_cftr_respiratory_basal_cell",
+    "input_sha256": "d409a30c07e2ce226ad895f103f4b409032c221ffed5a43235ebc91c1eacf67d",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:02:51 UTC"
+  },
+  {
+    "block_id": "R5_state_respiratory_basal_cell",
+    "input_sha256": "a500758b04b0ea32bfe51a6a40c76b350995f9d061b853016c84aa7830f664ac",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:03:11 UTC"
+  },
+  {
+    "block_id": "S0_smoking_reference_respiratory_basal_cell",
+    "input_sha256": "5c50a5b8575673fddfb0b8d5da7d74a04c8c690bd964636bdde8da25084db1d2",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:03:45 UTC"
+  },
+  {
+    "block_id": "S1_smoking_adjusted_respiratory_basal_cell",
+    "input_sha256": "805c899a9de3922f4fd063b33294e8baffd93bbe8c721798060417f96345ccf8",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:04:05 UTC"
+  },
+  {
+    "block_id": "B02_r0_reference_epithelial_cell_of_lower_respiratory_tract",
+    "input_sha256": "ace0208eba4e446e0b56e1ed370f5d9a976a6513baf63be3b9604c8c4b08eb4e",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:04:29 UTC"
+  },
+  {
+    "block_id": "B08_r1_dataset_epithelial_cell_of_lower_respiratory_tract",
+    "input_sha256": "8f0560f524aa0e972061c7882d21c85458df9b13e12f22b56974e9f0f6611002",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:04:32 UTC"
+  },
+  {
+    "block_id": "B14_r2_quality_epithelial_cell_of_lower_respiratory_tract",
+    "input_sha256": "45f0aa53189a229cb3d585106c3ae7d40c13adb703582141d3367e797cc2956f",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:04:40 UTC"
+  },
+  {
+    "block_id": "B26_r4_log_cftr_epithelial_cell_of_lower_respiratory_tract",
+    "input_sha256": "e74b3dd70ebd38f3a22bf191a422ec3dbfd41f6ab6b580378b6f9cc11e58267a",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:04:43 UTC"
+  },
+  {
+    "block_id": "R5_state_epithelial_cell_of_lower_respiratory_tract",
+    "input_sha256": "fae27b59e06909b5c35c80a8cf496ffcad1e5eaf5df40913f120354d51ff39f5",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:04:45 UTC"
+  },
+  {
+    "block_id": "S0_smoking_reference_epithelial_cell_of_lower_respiratory_tract",
+    "input_sha256": "4d08e9c20754d4f04ae7459088e4be5200231e1cc54a2538c05e0d5f2dad1a74",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:04:49 UTC"
+  },
+  {
+    "block_id": "S1_smoking_adjusted_epithelial_cell_of_lower_respiratory_tract",
+    "input_sha256": "4e7952c85f89ef5de2af947f438bf8c43559a326ff39f7c73589acbd5b236371",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:04:51 UTC"
+  },
+  {
+    "block_id": "B03_r0_reference_club_cell",
+    "input_sha256": "565ce42c3a6c0665369b2c1d64f9287630d47bd4db90c425c70871156f1994c5",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:04:54 UTC"
+  },
+  {
+    "block_id": "B09_r1_dataset_club_cell",
+    "input_sha256": "bbc57a7bb2971474d34cecd675672e31aa33ca76052ffd79ac6b584a7f8a6655",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:05:07 UTC"
+  },
+  {
+    "block_id": "B15_r2_quality_club_cell",
+    "input_sha256": "6fcfce36fcd0f7d32b42836c191dd669b180634b3ecea085c7701c1f2572fc70",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:05:54 UTC"
+  },
+  {
+    "block_id": "B27_r4_log_cftr_club_cell",
+    "input_sha256": "81c5e4c5c6b76fbb983b2759c3aca01d572d988442f6a01d250f1752e4620f76",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:06:11 UTC"
+  },
+  {
+    "block_id": "R5_state_club_cell",
+    "input_sha256": "86090805c0627bc0d98b054af16ff0d2975b0a5b76e81c11a7bb9f1f34de9e1b",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:06:24 UTC"
+  },
+  {
+    "block_id": "S0_smoking_reference_club_cell",
+    "input_sha256": "901ba9fd325960827cbb5ca68b78abaaf26090bb9d34fbaa2177148f8b7f2af3",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:06:43 UTC"
+  },
+  {
+    "block_id": "S1_smoking_adjusted_club_cell",
+    "input_sha256": "6eecfcb8a6a58e0bd6a9e31739c6e667737be6a276f434325c4406f2c794f488",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:06:53 UTC"
+  },
+  {
+    "block_id": "B04_r0_reference_pulmonary_alveolar_type_2_cell",
+    "input_sha256": "7cb3ece7c706c8f0fae124bac3f1ab9baca25d99e8c74e7cefbf89e439656cf4",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:07:06 UTC"
+  },
+  {
+    "block_id": "B10_r1_dataset_pulmonary_alveolar_type_2_cell",
+    "input_sha256": "aa948601eef2a10f8766de800744240dabc5ffa75184ca87606eeca6852c8cfa",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:07:20 UTC"
+  },
+  {
+    "block_id": "B16_r2_quality_pulmonary_alveolar_type_2_cell",
+    "input_sha256": "3b59d2a76216e05080a65e812acbc5eb5ef0ec4c73c1a7be87b9639c3e6f2949",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:07:56 UTC"
+  },
+  {
+    "block_id": "B28_r4_log_cftr_pulmonary_alveolar_type_2_cell",
+    "input_sha256": "4918c6f737fd2ec220501b387a0d14df99173e50f8e0305cbe478c04e3e1557c",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:08:15 UTC"
+  },
+  {
+    "block_id": "R5_state_pulmonary_alveolar_type_2_cell",
+    "input_sha256": "77f33a17ba07a6eef5b0ad9b63f902ec499d1c9eb2f58e0fc094405f90789292",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:08:29 UTC"
+  },
+  {
+    "block_id": "S0_smoking_reference_pulmonary_alveolar_type_2_cell",
+    "input_sha256": "cf2fbf6e4e07d6507dcf91d6efe3922b60e24ada1187f65204782dff1998b5ea",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:08:51 UTC"
+  },
+  {
+    "block_id": "S1_smoking_adjusted_pulmonary_alveolar_type_2_cell",
+    "input_sha256": "567bfc3f673acce026f7be5c3f65190b5548444f775e6d5f502ac84a644626b5",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:09:03 UTC"
+  },
+  {
+    "block_id": "B05_r0_reference_epithelial_cell_of_alveolus_of_lung",
+    "input_sha256": "308aa6a411c01ad1e0e7efafe955aa3240e0e53589812d719fe8a57245495842",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:09:16 UTC"
+  },
+  {
+    "block_id": "B11_r1_dataset_epithelial_cell_of_alveolus_of_lung",
+    "input_sha256": "d09f119c8fae15fb1476948d7ee96b717d04d3e5fea70f50f14bb68d4bd60470",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:09:20 UTC"
+  },
+  {
+    "block_id": "B17_r2_quality_epithelial_cell_of_alveolus_of_lung",
+    "input_sha256": "eea701b27ea8582e1bb5d8d34067c0d7bf66e701c7e77f0277f78dbf48c7d96e",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:09:23 UTC"
+  },
+  {
+    "block_id": "B29_r4_log_cftr_epithelial_cell_of_alveolus_of_lung",
+    "input_sha256": "0af3d54dcd5770b89c7a735fbfed68f025b10d93dd42cfc50b1c976c6697bff6",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:09:27 UTC"
+  },
+  {
+    "block_id": "R5_state_epithelial_cell_of_alveolus_of_lung",
+    "input_sha256": "cef57402143578149c4481b17e7ee16bbf48780c8ec9982ac09f4d47993c0bd6",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:09:31 UTC"
+  },
+  {
+    "block_id": "S0_smoking_reference_epithelial_cell_of_alveolus_of_lung",
+    "input_sha256": "fa4dd602125c8a58983580cf22c62150198fe8018d77e427cbb08b57c1b61e95",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:09:34 UTC"
+  },
+  {
+    "block_id": "S1_smoking_adjusted_epithelial_cell_of_alveolus_of_lung",
+    "input_sha256": "d48fd8d9751ad97a0a26eb1935ba25f79e48caeaea48bae04f2dd9bdd6683210",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:09:38 UTC"
+  },
+  {
+    "block_id": "B06_r0_reference_ionocyte",
+    "input_sha256": "b24d41c8c3f4d46b8d761b5e2d1259f236cfa3dae183aadd033b8d793d30385a",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:09:42 UTC"
+  },
+  {
+    "block_id": "B12_r1_dataset_ionocyte",
+    "input_sha256": "8107c48048c8f3f5954f280aacf2f2ce13817b6fe26cb5eef9362aae8a9efe66",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:09:43 UTC"
+  },
+  {
+    "block_id": "B18_r2_quality_ionocyte",
+    "input_sha256": "6a5d6f083b7170f066bacbe905c29d667fe8d648b194a45045df2aebdfe1f06f",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:09:46 UTC"
+  },
+  {
+    "block_id": "B30_r4_log_cftr_ionocyte",
+    "input_sha256": "5e61554dfc9836cda448b45d3e4b7c481cfd159768d87bb5ee8bd09072772b9a",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:09:47 UTC"
+  },
+  {
+    "block_id": "R5_state_ionocyte",
+    "input_sha256": "68096181aae7bb43ff9e8127ecdc31355c8256c705604e6eed8d48ed2982dd4b",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:09:49 UTC"
+  },
+  {
+    "block_id": "S0_smoking_reference_ionocyte",
+    "input_sha256": "e3a55e4d9d38e23e8bd30f2c766bd91eb1dac6b76597a49b968ce77e86451842",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:09:50 UTC"
+  },
+  {
+    "block_id": "S1_smoking_adjusted_ionocyte",
+    "input_sha256": "518de73a44f2356de87bd94ebfeca203834a7c9a36d52f205288a2cd99f51b04",
+    "call_args": {
+      "model": "LN",
+      "ln_estimator": "joint_ln",
+      "ln_operational_fallback": "none",
+      "additional_tests": [],
+      "opt": "lbfgs",
+      "cpc": 0,
+      "mincp": 1,
+      "ncore": 1,
+      "keep_diagnostics": true,
+      "verbose": false,
+      "recovery": "auto"
+    },
+    "started_utc": "2026-11-10 00:09:52 UTC"
+  }
+]
