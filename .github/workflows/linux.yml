@@ -25,7 +25,9 @@ jobs:
       - name: Install reporting dependencies
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends r-base-core r-cran-data.table r-cran-r.utils fonts-dejavu-core tex-gyre texlive-fonts-recommended texlive-latex-extra texlive-pictures
+          sudo apt-get install -y --no-install-recommends \
+            r-base-core r-cran-data.table r-cran-r.utils fonts-dejavu-core \
+            lmodern tex-gyre texlive-fonts-recommended texlive-latex-extra texlive-pictures
           python -m pip install -r simulation/reporting/requirements.txt -r hlca_coexpression/reporting/requirements.txt
       - name: Rebuild simulation figures and tables
         working-directory: simulation

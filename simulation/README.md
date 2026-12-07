@@ -49,7 +49,7 @@ Cases with DEVIL require the separate package `devil` 0.99.0, from `caravagnalab
 
 ## Compare with the published study
 
-The `data/` directory contains published summaries and selected per-fit records. To rebuild the figures and check the numerical tables, use the Python plotting packages, the study R library and `pdflatex` with the `standalone`, TikZ, Latin Modern and TeX Gyre Heros packages.
+The `data/` directory contains published summaries and selected per-fit records. To rebuild the figures and check the numerical tables, use the Python plotting packages, the study R library and `pdflatex` with the `standalone`, TikZ, Latin Modern and TeX Gyre Heros packages. On Ubuntu 24.04, install `lmodern` for Figure S4 and `tex-gyre` for Figure S5. [Ubuntu installation commands](../.github/workflows/linux.yml)
 
 ```sh
 python reporting/rebuild.py outputs/published
